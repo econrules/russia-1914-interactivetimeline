@@ -176,6 +176,8 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 .score{font:400 26px "Ruslan Display",serif;color:var(--crim)}
 .reset{border:1px solid var(--gold);background:var(--paper);color:var(--ink);padding:8px 12px;cursor:pointer;font-size:16px}
 /* sources */
+#sources .cols{display:block}#sources .cols>div{margin:0 0 26px}#sources .cols .phl ul{columns:2;column-gap:36px}#sources .apa li{break-inside:avoid}@media(max-width:900px){#sources .cols .phl ul{columns:1}}
+.apa{list-style:none;padding:0!important;margin:0}.apa li{padding-left:2em;text-indent:-2em;margin:0 0 8px;font-size:14.5px;line-height:1.45;overflow-wrap:anywhere}.apa li a{word-break:break-all}
 .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}.cols>div:first-child{grid-row:span 2}.cols .phl{grid-column:2/4}.cols .phl ul{columns:2;column-gap:30px}.cols .phl li{break-inside:avoid}@media(max-width:900px){.cols>div:first-child{grid-row:auto}.cols .phl{grid-column:auto}.cols .phl ul{columns:1}}
 .cols h3{font:400 22px "Ruslan Display",serif}
 .cols ul{padding-left:18px;font-size:16px;line-height:1.45}
@@ -333,7 +335,7 @@ body.free .journey{pointer-events:none}
 <div id="labels"><div class="tip" id="tip" hidden></div></div>
 
 <div class="bar" id="bar">
-  <nav><a href="#top">The land</a><a href="#society">Society</a><a href="#fuseS">The fuse</a><a href="#groups">Perspectives</a><a href="#war">The war</a><a href="#model">Revolution model</a><a href="#sources">Sources</a></nav>
+  <nav><a href="#top">The land</a><a href="#society">Society</a><a href="#fuseS">The fuse</a><a href="#groups">Perspectives</a><a href="#war">The war</a><a href="#model">Revolution model</a><a href="#sources">Works cited</a></nav>
   <div class="meter" title="How much pressure for change has built up by the event you are reading"><span>Pressure for change</span><span class="gauge"><i id="gauge"></i></span><b id="when">1914</b></div>
 </div>
 
@@ -417,7 +419,7 @@ body.free .journey{pointer-events:none}
 
 <section class="band paper" id="sources">
   <div class="wrap">
-    <div class="head"><h2>Sources</h2><p>Every photo on this site is listed here. Each link opens its page on Wikimedia Commons, which gives the creator, date and licence. Before you use a source's content, note its origin and purpose.</p></div>
+    <div class="head"><h2>Works cited</h2><p>Every image, video, film and document used on this site, in APA 7th edition format. Each link opens the source, and for images that is usually its Wikimedia Commons page, which gives the creator, date and licence. Before you use a source's content, note its origin and purpose.</p></div>
     <div class="cols" id="cols"></div>
   </div>
 </section>
@@ -678,7 +680,7 @@ const PH={
  f3:["The coronation of Nicholas II and Alexandra in Moscow, 1896","Painting by Laurits Tuxen, 1898","Coronation_of_Nicholas_II_by_L.Tuxen_(1898,_Hermitage).jpg"],
  f4:["Vladimir Ulyanov (Lenin) after his Siberian exile","Photograph, 1900","Vladimir_Lenin_after_finishing_his_exile_in_Siberia,_1900-1.jpg"],
  abd:["2 (15) March 1917: in his train at Pskov, Nicholas II signs his abdication in front of his generals and the Duma deputies Guchkov and Shulgin","Painting by Vladimir Pchelin, 1927","Отречение Николая II.jpg"],
- f5:["Russian battleships burn and sink under Japanese fire at Tsushima, 27 May 1905","Painting by Tōjō Shōtarō, 1905","Battle of Tsushima, 1905 by Tōjō Shōtarō.jpg"],
+ f5:["Port Arthur, February 1904: a Russian popular print shows shore batteries firing on Japanese torpedo boats. Prints like this promised victory; in fact the surprise attack crippled three Russian warships, and by December 1904 Japanese siege guns had sunk the trapped fleet in the harbour","Russian popular print (lubok), 1904","https://warfarehistorynetwork.com/article/baiting-the-russian-bear-the-siege-of-port-arthur/"],
  f6:["Soldiers fire on marchers. Careful: this famous image is a still from the 1925 Soviet film 'January 9th', not a photo of the real day","Film still, Vyacheslav Viskovsky, 1925","Bloody_Sunday_Russia_1905.png"],
  f7:["Nicholas II opens the first State Duma in the Winter Palace, 27 April 1906: courtiers in uniform on the left, elected deputies in plain clothes on the right","K. E. von Hahn, 1906","Opening of Duma.jpg"],
  f8:["Pyotr Stolypin, Prime Minister 1906–11","Library of Congress","Pyotr_Stolypin_LOC_07327.jpg"],
@@ -750,6 +752,106 @@ const STATS={
 const statHTML=k=>{const s=STATS[k];if(!s)return "";return `<div class="stats">${s.map(([v,l])=>`<div><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join("")}</div>`};
 const AREAS=[["Russian Empire (1914)",22.8,"#b8892b"],["Canada",10.0,"#a8642a"],["USA",9.8,"#9b1c1f"],["China",9.6,"#22508f"],["Brazil",8.5,"#1e5a46"],["Australia",7.7,"#1e5a46"],["India",3.3,"#22508f"],["France",0.55,"#7d6e5a"],["Thailand",0.51,"#7d6e5a"],["UK",0.24,"#7d6e5a"]];
 const areaHTML=()=>`<div class="areas"><span class="sc">Area, million km² (today's borders)</span>${AREAS.map(([n,v,c])=>`<div class="ar"><span>${n}</span><i style="width:${(v/22.8*100).toFixed(1)}%;background:${c}"></i><b>${v}</b></div>`).join("")}</div>`;
+/* ---------- works cited (APA 7) ---------- */
+/* image key -> [author (APA) or "", date, title, medium, extra source note] ; link comes from PH */
+const APAIMG={
+ g1:["Prokudin-Gorsky, S. M.","1909","Goritsy Monastery on the Sheksna River","Photograph"],
+ g4:["","1917","Nevsky Prospekt, Petrograd","Illustration","In B. Holmes, Burton Holmes travelogues"],
+ g5:["Prokudin-Gorsky, S. M.","ca. 1910","The upper Volga near Zubtsov","Photograph"],
+ g7:["Prokudin-Gorsky, S. M.","ca. 1905–1915","Peoples of the Caucasus","Photographs"],
+ g8:["Prokudin-Gorsky, S. M.","1911","Alim Khan, Emir of Bukhara","Photograph"],
+ g10:["Norman, H.","1902","A small station in Siberia","Illustration","In All the Russias"],
+ g11:["Wierusz-Kowalski, A.","1903","Kulig w zimowym krajobrazie [Sleigh ride in a winter landscape]","Painting"],
+ g12:["Prokudin-Gorsky, S. M.","1909–1912","Prokudin-Gorskii collection","Photographs"],
+ e1:["","ca. 1900–1905","Pyotr Durnovo","Photograph"],
+ e2:["Beltrame, A.","1914, July 12","The assassination in Sarajevo","Illustration","La Domenica del Corriere"],
+ e3:["","1914, August 2","Nicholas II declaring war from the balcony of the Winter Palace","Postcard photograph"],
+ e5:["","1914","Russian prisoners after Tannenberg","Photograph"],
+ e7:["","1916","Russian troops with Winchester M1895 rifles","Photograph"],
+ e10:["","1916","Nicholas II gives the Easter kiss to a soldier","Photograph"],
+ e11:["Bulla, K.","1914","Rasputin among his followers","Photograph"],
+ e13:["","1916","Aleksei Brusilov","Photograph"],
+ e14:["","ca. 1916","Kyrgyz fleeing to China after the 1916 revolt","Photograph"],
+ e16:["","1916","Grigori Rasputin","Photograph"],
+ e17:["Pringle, J. M.","1917","Petrograd. Women parading to the Duma","Photograph","Library of Congress"],
+ e12:["Pringle, J. M.","1917","Petrograd. Women discussing the bread allowance","Photograph","Library of Congress"],
+ e0:["","1917, February 23","Women workers of the Putilov factory demonstrate","Photograph"],
+ e8:["Knox, A.","1915","Refugees from the German advance north-west of Dvinsk","Photograph"],
+ e15:["Russian Information Bureau","ca. 1917","Pavel Milyukov","Photograph"],
+ f0:["Kustodiev, B.","1907","Reading of the Manifesto (Liberation of the peasants)","Painting"],
+ f1:["","1881, March","The assassination of Alexander II","Engraving","Vsemirnaya Illyustratsiya"],
+ f2:["","1891","Tolstoy organising famine relief in Samara","Photograph"],
+ f3:["Tuxen, L.","1898","The coronation of Nicholas II","Painting","State Hermitage Museum"],
+ f4:["","1900","Vladimir Lenin after his exile in Siberia","Photograph"],
+ f5:["","1904","Russian shore batteries at Port Arthur fire on Japanese torpedo boats","Lubok (popular print)","Reproduced in Warfare History Network"],
+ abd:["Pchelin, V. N.","1927","The abdication of Nicholas II","Painting","State Historical Museum, Moscow"],
+ f6:["Viskovsky, V.","1925","Bloody Sunday, still from the film January 9th","Film still"],
+ f7:["von Hahn, K. E.","1906","Opening of the State Duma","Photograph"],
+ f8:["","ca. 1906–1911","Pyotr Stolypin","Photograph","Library of Congress"],
+ f10:["Bulla Studio","1913","Nicholas II, Alexandra and Alexei during the tercentenary in Moscow","Photograph"],
+ r0:["Boasson and Eggler","1913","The Russian imperial family","Photograph"],
+ r1:["","1903","A nobleman in costume for the 1903 court ball","Photograph"],
+ r3:["Yermakov, D.","1900s","Muslim sellers of carpets","Photograph"],
+ r5:["Prokudin-Gorsky, S. M.","1909","Russian peasant girls in Kirillov","Photograph"],
+ r6:["Graham, S.","1914","Soldiers at a field kitchen","Photograph","In The Russian army from within"],
+ r7:["Prokudin-Gorsky, S. M.","ca. 1904–1915","Dagestani man and woman","Photograph"],
+ v_nob:["Nadar, P.","ca. 1900","Princess Zinaida Yusupova","Photograph"],
+ g6:["Prokudin-Gorsky, S. M.","1909","Peasants at the harvest","Photograph"],
+ g9:["Prokudin-Gorsky, S. M.","ca. 1910","The iron bridge on stone pillars, Ural, Trans-Siberian Railway","Photograph"],
+ v_pea2:["Prokudin-Gorsky, S. M.","1909","Peasants haymaking","Photograph"],
+ v_wk2:["","n.d.","Miners before descent, Lysychansk","Photograph"],
+ v_rev:["Pleyer, W.","1916","Lenin in Zürich","Photograph"],
+ v_wk3:["","n.d.","Workers of the Putilov factory","Photograph"],
+ c_war:["","1919","Warsaw, Saxon Square from the air","Aerial photograph"],
+ c_kie:["","1918","Khreshchatyk, Kyiv","Photograph"],
+ c_ode:["","before 1906","Motor car climbing the Giant Steps, Odessa","Postcard"],
+ c_rig:["Bain News Service","ca. 1915","Crown Prince Boulevard, Riga","Photograph","Library of Congress"],
+ c_bak:["","early 1900s","The oil gusher fire at Bibi-Heybat, Baku","Photochrom postcard"],
+ c_tif:["Prokudin-Gorsky, S. M.","early 1900s","View of Havlabar, Tiflis","Photograph"],
+ c_vla:["","1900s","Vladivostok","Postcard"],
+ c_irk:["","early 1900s","The Irkutsk club","Postcard"],
+ c_kaz:["","1900s","Church of the Intercession, Kazan","Photograph"],
+ c_eka:["Prokudin-Gorsky, S. M.","1910","Verkh-Isetsky ironworks near Ekaterinburg","Photograph"],
+ c_sam:["Prokudin-Gorsky, S. M.","1905–1915","Traders in Samarkand","Photograph"]
+};
+/* [html reference, url] — italics marked with *...* */
+const APAVID=[
+ ["Epic History. (2016, August 5). *The Russian Revolution 1917* [Video]. YouTube.",YT+"cV9G1QUIm7w"],
+ ["MooMooMath and Science. (2018, December 13). *Taiga biome explained: Wildlife, weather, and ecosystem overview* [Video]. YouTube.",YT+"gjcs2P9PcMg"],
+ ["National Geographic. (2017, November 10). *The revolution that shaped Russia* [Video]. YouTube.",YT+"OHZ3Qww9kIY"],
+ ["National Geographic. (2018, February 2). *What are tundras?* [Video]. YouTube.",YT+"RT6x5GVPFG8"],
+ ["OverSimplified. (2016, October 21). *WW1 - Oversimplified (Part 1)* [Video]. YouTube.",YT+"dHSQAEam2yc"],
+ ["Smart History of Russia. (2017, July 22). *Russia in World War I - History of Russia in 100 minutes (Part 20 of 36)* [Video]. YouTube.",YT+"PAkyRyo07Hw"],
+ ["Sularz, A. (2014, April 30). *Crisis & revolution in Russia (1905)* [Video]. YouTube.",YT+"55GvxYq9yXw"],
+ ["The Armchair Historian. (2023, September 30). *WW1 from Russia's perspective | Animated history* [Video]. YouTube.",YT+"6vwF6EWIAKk"],
+ ["The Great War. (2015, April 13). *The last Tsar of Russia - Nicholas II | Who did what in WW1?* [Video]. YouTube.",YT+"2OnTLEYbkds"],
+ ["Wendover Productions. (2017, March 29). *Russia's geography problem* [Video]. YouTube.",YT+"v3C_5bsdQWg"]
+];
+const APAFILM=[
+ ["*History of the war: Russian front 1917* [Film]. (1917). BFI Player.","https://player.bfi.org.uk/free/film/watch-history-of-the-war-russian-front-1917-online"],
+ ["Imperial War Museums. (1916). *With the Russian army* (IWM 1062-1) [Film]. IWM Film.","https://film.iwmcollections.org.uk/record/973"],
+ ["Imperial War Museums. (n.d.). *Revolution in Russia 1917* (IWM 1094) [Film]. IWM Film.","https://film.iwmcollections.org.uk/record/19462"],
+ ["Net-Film. (n.d.). *Newsreels of the First World War* [Film]. Net-Film archive.","https://www.net-film.ru/en/film-103799"]
+];
+const APATXT=[
+ ["Alexandra Feodorovna. (1923). *Letters of the Tsaritsa to the Tsar, 1914–1916*. Duckworth.","https://archive.org/search?query=letters+of+the+tsaritsa+to+the+tsar"],
+ ["Golder, F. A. (Ed.). (1927). *Documents of Russian history, 1914–1917*. The Century Co. (Source of the Durnovo memorandum, Milyukov's Duma speech and Rodzianko's telegrams.)","https://archive.org/search?query=documents+of+russian+history+golder"],
+ ["Lenin, V. I. (1974). The war and Russian Social-Democracy. In *Collected works* (Vol. 21, pp. 25–34). Progress Publishers. (Original work published 1914)","https://www.marxists.org/archive/lenin/works/1914/sep/28.htm"],
+ ["Lynch, M. (2015). *Reaction and revolution: Russia 1894–1924* (4th ed.). Hodder Education.",""],
+ ["Figes, O. (1996). *A people's tragedy: The Russian Revolution, 1891–1924*. Jonathan Cape. (Nicholas II's 1895 speech and Gapon's 1905 petition are quoted here in English translation.)",""],
+ ["Demoscope Weekly. (n.d.). *First general census of the Russian Empire of 1897: Population by native language* [Data set].","http://www.demoscope.ru/weekly/ssp/rus_lan_97.php"],
+ ["NASA Earth Observatory. (2005). *Blue Marble: Next generation* [Data set]. NASA Visible Earth.","https://visibleearth.nasa.gov/collection/1484/blue-marble"],
+ ["Natural Earth. (n.d.). *Free vector and raster map data* [Data set].","https://www.naturalearthdata.com/"],
+ ["Warfare History Network. (2018). *Baiting the Russian bear: The siege of Port Arthur*.","https://warfarehistorynetwork.com/article/baiting-the-russian-bear-the-siege-of-port-arthur/"]
+];
+function apaImgRef(k){const a=APAIMG[k],p=PH[k];if(!a||!p)return null;const [au,d,t,m,x]=a;
+ const src=/^https:\/\/warfare/.test(phURL(p))?"Warfare History Network":/Category:/.test(phURL(p))?"Wikimedia Commons":"Wikimedia Commons";
+ const inB=x&&x.startsWith("In ")?`In *${x.slice(3)}*. `:"";const via=x&&!inB&&!/^Reproduced/.test(x)?`${x}, via ${src}.`:`${src}.`;
+ const A=au?(/\.$/.test(au)?au:au+"."):"";
+ const s=au?`${A} (${d}). *${t}* [${m}]. ${inB}${via}`:`*${t}* [${m}]. (${d}). ${inB}${via}`;
+ return [s,phURL(p)]}
+const apaHTML=([s,u])=>{const t=esc(s).replace(/\*(.+?)\*/g,"<i>$1</i>");return `<li>${t}${u?` <a href="${u}" target="_blank" rel="noopener">${esc((()=>{try{return decodeURIComponent(u)}catch(e){return u}})())}</a>`:""}</li>`};
+const apaSort=l=>l.slice().sort((a,b)=>a[0].replace(/[*]/g,"").localeCompare(b[0].replace(/[*]/g,""),"en",{sensitivity:"base"}));
 /* ---------- recipe for revolution: clue collecting ---------- */
 const RING=["Money troubles","Class hatred","Thinkers turn","Government fails","Elite loses faith","Hopes dashed","Force fails","The spark"];
 const RCOL=["#b8892b","#9b1c1f","#22508f","#6b4f8a","#1e5a46","#c46a1a","#4b4038","#d23a3f"];
@@ -1119,9 +1221,10 @@ function score(){const n=MODEL.filter((_,i)=>saved[i]&&saved[i].c).length;$("#sc
 $("#mod").addEventListener("input",e=>{const t=e.target,i=t.dataset.i;if(i==null)return;saved[i]=saved[i]||{};if(t.type==="checkbox")saved[i].c=t.checked;else saved[i][t.dataset.f]=t.value;save();score()});
 $("#reset").addEventListener("click",()=>{const b=$("#reset");if(b.dataset.armed){saved={};save();rec={};rsave();rJars();document.querySelectorAll(".rtags").forEach(el=>{el.outerHTML=rtagHTML(el.dataset.k)});renderM();b.textContent="Clear my notes";delete b.dataset.armed}else{b.dataset.armed=1;b.textContent="Tap again to clear everything"}});
 renderM();
-delete SRC["Photos on Wikimedia Commons"];{const used=new Set(Object.keys(PH).filter(k=>!["v_pea","v_wk","r8","r4"].includes(k)));SRC["Photos used on this site"]=[...used].map(k=>{const c=PH[k][0].split(/[.:;]/)[0];return [(c.length>70?c.slice(0,68)+"…":c)+" ("+PH[k][1].replace(/^Photo: /,"")+")",phURL(PH[k])]})}
-$("#cols").innerHTML=Object.entries(SRC).map(([h,l])=>`<div${h==="Photos used on this site"?' class="phl"':""}><h3>${h}</h3><ul>${l.map(([t,u])=>`<li><a href="${u}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join("")}</ul></div>`).join("")+
- `<div style="grid-column:1/-1" class="small mute">Map: relief and winter imagery from NASA (Blue Marble), elevation from NASA/NOAA data, rivers, lakes and coastlines from Natural Earth; the 1914 border is drawn approximately. Sounds (steam train, artillery, falling shells) are generated in the browser, not period recordings. Figures: 1897 census; social classes from Michael Lynch; nationality and yield figures from the class slides. War figures are rounded estimates and historians' numbers vary. Quotations are in common English translations.</div>`;
+{const used=Object.keys(PH).filter(k=>!["v_pea","v_wk","r8","r4"].includes(k));const imgs=apaSort(used.map(apaImgRef).filter(Boolean));
+const sec=(h,l,cls)=>`<div${cls?` class="${cls}"`:""}><h3>${h}</h3><ul class="apa">${l.map(apaHTML).join("")}</ul></div>`;
+$("#cols").innerHTML=sec("Images",imgs,"phl")+sec("Videos",apaSort(APAVID))+sec("Archive film",apaSort(APAFILM))+sec("Documents, books and data",apaSort(APATXT))+
+`<div style="grid-column:1/-1" class="small mute">Map: relief and winter imagery from NASA (Blue Marble), elevation from NASA/NOAA data, rivers, lakes and coastlines from Natural Earth; the 1914 border is drawn approximately. Sounds (steam train, artillery, falling shells) are generated in the browser, not period recordings. Figures: 1897 census; social classes from Michael Lynch; nationality and yield figures from the class slides. War figures are rounded estimates and historians' numbers vary. Quotations are in common English translations.</div>`;}
 
 /* ---------------- journey cards ---------------- */
 const geoEl=$("#top"),warEl=$("#war");
