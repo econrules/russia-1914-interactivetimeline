@@ -2,6 +2,10 @@
 <title>Russia 1914–1917</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="height.png" as="image" fetchpriority="high">
+<link rel="preload" href="relief_s.webp" as="image" fetchpriority="high">
+<link rel="preload" href="three.min.js" as="script">
 <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Ruslan+Display&family=Forum&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday learning, staged like a museum exhibition of the late Empire
@@ -721,7 +725,7 @@ const PH={
 const CITYPH={"St Petersburg / Petrograd":"g4","Warsaw":"c_war","Kiev":"c_kie","Odessa":"c_ode","Riga":"c_rig","Baku":"c_bak","Tiflis":"c_tif","Vladivostok":"c_vla","Irkutsk":"c_irk","Kazan":"c_kaz","Ekaterinburg":"c_eka","Samarkand":"c_sam"};
 const GROUPPH=["r0","v_nob",null,"r3","v_wk2","v_pea2","r6","r7","v_rev"];
 const phURL=p=>/^https:/.test(p[2])?p[2]:"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(p[2]);
-const phHTML=(k,cls)=>{const p=PH[k];if(!p)return "";return `<figure class="ph ${cls||""}"><img src="ph/${k}.jpg" alt="${esc(p[0])}" loading="lazy"><figcaption>${esc(p[0])} <a href="${phURL(p)}" target="_blank" rel="noopener">${esc(p[1])}</a></figcaption></figure>`};
+const phHTML=(k,cls)=>{const p=PH[k];if(!p)return "";return `<figure class="ph ${cls||""}"><img src="ph/${k}.jpg" alt="${esc(p[0])}" loading="lazy" decoding="async" fetchpriority="low"><figcaption>${esc(p[0])} <a href="${phURL(p)}" target="_blank" rel="noopener">${esc(p[1])}</a></figcaption></figure>`};
 /* key data per card */
 const STATS={
  g1:[["22.8m km²","land area"],["~170m","people in 1914"],["9,000 km","west to east"],["−67.8°C","Verkhoyansk, 1892: the coldest town on Earth"]],
@@ -1343,7 +1347,7 @@ function apply(dt){
  const ri=GEO.findIndex(s=>s.rail);
  lay.railT=j.type==="geo"?Math.min(Math.max((state.f-(ri-.6))/.9,0),1)*(state.f>ri-.6?1:0):(near.rail?1:0);
  if(j.type==="geo"&&state.f>=GEO.length-1.5)lay.railT=0;
- lay.winterT=manualWinter!=null?manualWinter:(j.type==="geo"&&near.winter?1:0);
+ lay.winterT=manualWinter!=null?manualWinter:(j.type==="geo"&&near.winter?1:0);if(lay.winterT&&window.__needWinter)window.__needWinter();
  const fn=j.type==="war"?near.front:0;
  lay.ft={f14:fn===14?1:(fn===15?.25:0),f15:fn>=15?(fn===16?.35:1):0,f16:fn===16?1:0};
  lay.paleT=j.type==="geo"&&near.peoples?1:0;
@@ -1436,7 +1440,10 @@ function loadImg(src){return new Promise((res,rej)=>{const i=new Image();i.onloa
   const tr=new T.Texture(r);tr.needsUpdate=true;const tw=new T.Texture(r);tw.needsUpdate=true;
   buildTerrain(h,tr,tw);
   const swap=(m,img)=>{const t=new T.Texture(img);t.encoding=T.sRGBEncoding;t.anisotropy=renderer.capabilities.getMaxAnisotropy();t.minFilter=T.LinearMipmapLinearFilter;t.needsUpdate=true;const o=m.map;m.map=t;m.needsUpdate=true;if(o&&o!==tr&&o!==tw)o.dispose()};
-  loadImg("relief.webp").then(i=>{swap(reliefMat,i);return loadImg("winter.webp")}).then(i=>swap(winterMat,i)).catch(e=>console.error(e));
+  loadImg("relief.webp").then(i=>swap(reliefMat,i)).catch(e=>console.error(e));
+  /* winter map: fetched only when first needed, or once the page has been idle a while */
+  let wq=null;window.__needWinter=()=>wq||(wq=loadImg("winter.webp").then(i=>swap(winterMat,i)).catch(e=>console.error(e)));
+  setTimeout(()=>(window.requestIdleCallback||setTimeout)(()=>window.__needWinter()),15000);
  }catch(e){stage.style.background="#120f0c url(relief_s.webp) center/cover";console.error(e)}
  requestAnimationFrame(frame);
 })();
