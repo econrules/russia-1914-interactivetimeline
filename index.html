@@ -1548,7 +1548,7 @@ const CLOSE=[
   {h:"A top-heavy, corrupt government",t:"Decisions piled up in the St Petersburg ministries. Junior officials were badly paid, so bribes were common, and top jobs went to nobles with the right family and court connections rather than to the most able. Most Russians met the state only as the tax collector, the policeman and the army recruiter."},
   {h:"The Duma: a voice denied",t:"The first Duma (1906) lasted 72 days and the second about three months before the Tsar dissolved them. In 1907 the voting law was changed so that landowners' votes counted for far more than peasants' and workers'. Even liberal nobles and businessmen who wanted to help run the country felt shut out."},
   {h:"An empire held by force",t:"Russia ruled more than a hundred peoples, many conquered in the 1800s. Russification and the army held the Empire together, but the Poles rose in 1830 and 1863, and in 1905 Poland, Finland, the Baltic provinces and the Caucasus all saw revolts."}],
- [{h:"The great spurt",t:"In the 1890s Finance Minister Sergei Witte drove fast industrialisation: railways, coal, iron and oil. Industrial output grew by about 8% a year, among the fastest rates in the world."},
+ [{h:"The great spurt",t:"In the 1890s Finance Minister Sergei Witte drove fast industrialisation, and output grew by about 8% a year. But the boom was run by and for the state. Peasants paid for it through taxes, foreign lenders financed it, and it was crowded into a few regions. The new factory workers lived and worked in harsh conditions, and when the boom collapsed in 1900 they were the first to suffer.",st:[["6m → 16m","tonnes of coal a year, 1890 → 1900"],["0.9m → 2.9m","tonnes of pig iron a year, 1890 → 1900"],["30,600 → 53,200","km of railway, 1890 → 1900"]],n:"Figures rounded, as given in standard textbooks such as Lynch."},
   {h:"Paid for by peasants and foreign loans",t:"Witte paid for it with heavy taxes on everyday goods such as vodka, sugar, matches and kerosene, which hit the poor hardest, and with huge loans from France. By 1914 Russia owed more abroad than almost any other country."},
   {h:"Still far behind",t:"Even after the spurt, Russia in 1913 made about 4 to 5 million tonnes of steel; Germany made about 17 million and the USA over 30 million. Most Russians still farmed by hand, and a Russian acre grew about a quarter of the grain of a British one."},
   {h:"Boom, bust and hungry years",t:"Fast growth brought sudden slumps. In the industrial crisis of 1900–03 thousands of factories closed and workers lost their jobs. Bad harvests brought hunger again in 1901, 1906 and 1911, while grain was still exported."}],
@@ -1567,7 +1567,7 @@ let cIdx=0;
 function renderClose(){const el=$("#cgrid");if(!el)return;
  $("#ctabs").innerHTML=[0,1,2,3].map(i=>`<button type="button" data-i="${i}" aria-pressed="${i===cIdx}" style="--rc:${RCOL[i]}">${RING[i]}</button>`).join("");
  $("#cintro").textContent=CINTRO[cIdx];
- el.innerHTML=CLOSE[cIdx].map((x,j)=>`<div style="--rc:${RCOL[cIdx]}"><h3>${esc(x.h)}</h3><p>${esc(x.t)}</p>${rtagHTML("k"+cIdx+"_"+j)}</div>`).join("")}
+ el.innerHTML=CLOSE[cIdx].map((x,j)=>`<div style="--rc:${RCOL[cIdx]}"><h3>${esc(x.h)}</h3><p>${esc(x.t)}</p>${x.st?`<div class="stats">${x.st.map(([v,l])=>`<div><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join("")}</div>`:""}${x.n?`<p class="small mute">${esc(x.n)}</p>`:""}${rtagHTML("k"+cIdx+"_"+j)}</div>`).join("")}
 if($("#ctabs")){$("#ctabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cIdx=+b.dataset.i;renderClose()});renderClose()}
 
 /* ---------- strike the match ---------- */
@@ -1626,7 +1626,7 @@ $("#bSound").addEventListener("click",()=>{sndOn=!sndOn;const b=$("#bSound");b.s
 if($("#fuseS")){
  const sec=$("#fuseS"),cv=$("#wick"),card=$("#fcard"),N=FUSE.length;
  sec.style.height=(N+2)*58+"vh";
- const END={d:"August 1914",h:"The powder keg",t:"Russia went to war in 1914 with every one of these preconditions in place. The fuse had been burning for fifty years: in Eckstein's terms, the wood was dry. Scroll on to see whose Russia it was. The spark, the war, comes in part two.",k:"end"};
+ const END={d:"August 1914",h:"The powder keg",t:"Russia went to war in 1914 with every one of these preconditions in place. The fuse had been burning for fifty years: in Eckstein's terms, the wood was dry. Next, meet the people of the Empire and find out what each group wanted. The spark, the war, comes in part two.",k:"end"};
  const START={d:"Before you scroll",h:"Light the fuse",t:"Each mark on the fuse is a precondition for 1917, from before the war. As the flame reaches it, read what happened and decide which kind it is: political, economic, social or psychological.",k:"start"};
  const fr=i=>(i+1)/(N+1.4);
  let shown=-2,W=0,H=0,dpr=1,sparks=[],lastT=performance.now(),flame=1,boom=0;
