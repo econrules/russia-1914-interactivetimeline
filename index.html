@@ -1,5 +1,5 @@
 <meta charset="utf-8">
-<title>Russia 1914–1917</title>
+<title>Russia before 1917, part one: the preconditions of revolution</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -333,14 +333,47 @@ body.free .journey{pointer-events:none}
 .topts button.mine{outline:2px solid #fff;outline-offset:1px;opacity:1}
 .tsar .tr{border-top:1px solid rgba(226,189,98,.4);padding-top:8px}.tsar .tr b{color:var(--gold2)}
 .tre{font:13px "Forum",serif;letter-spacing:.08em;background:none;border:none;color:#cdbf9f;text-decoration:underline;cursor:pointer;padding:0}
+
+.eq{display:flex;align-items:stretch;justify-content:center;gap:14px;flex-wrap:wrap;max-width:1000px;margin:0 auto 26px}
+.eq>div{flex:1 1 220px;border:2px solid var(--line);background:rgba(255,255,255,.5);padding:14px 16px}
+.eq .op{flex:0 0 auto;align-self:center;border:none;background:none;padding:0;font:700 44px/1 "Old Standard TT",serif;color:var(--gold)}
+.eq h3{margin:0 0 2px;font:700 22px "Old Standard TT",serif}.eq .sub{font:14px "Forum",serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.eq .pre{border-color:var(--cob)}.eq .pre h3{color:var(--cob)}.eq .prec{border-color:var(--crim)}.eq .prec h3{color:var(--crim)}
+.eq .rev{border-color:var(--gold);background:rgba(184,137,43,.12)}.eq .rev h3{color:var(--gold)}
+.cats{list-style:none;margin:8px 0 0;padding:0}.cats li{display:flex;gap:8px;align-items:flex-start;font-size:15px;line-height:1.35;margin:6px 0}
+.cats li i{flex:none;width:12px;height:12px;margin-top:4px;background:var(--rc);border-radius:2px}
+.cats li b{white-space:nowrap}
+.eqnote{max-width:820px;margin:0 auto;text-align:center;font-size:17px}
+.jrow{grid-template-columns:repeat(var(--n,4),1fr)!important}
+.next{background:var(--night);color:var(--paper);text-align:center;background-image:radial-gradient(ellipse at 50% 0%,rgba(155,28,31,.45),transparent 70%)}
+.next h2{color:var(--paper)}.next p{max-width:720px;margin:0 auto 18px;font-size:18px}
+.gobig{display:inline-block;font:700 20px "Old Standard TT",serif;color:#1d1611;background:var(--gold2);border:2px solid var(--gold);padding:14px 26px;text-decoration:none}
+.gobig:hover{background:#f0cf7a}
+.hit{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin-top:18px}
+.hit>div{background:rgba(255,255,255,.45);border:1px solid var(--line);padding:14px 16px}
+.hit .ht{display:flex;gap:10px;align-items:center;margin-bottom:6px}.hit .ht svg{width:44px;height:44px;flex:none}
+.hit h3{margin:0;font:700 18px "Old Standard TT",serif}.hit .share{font-size:13px;color:var(--mute)}.hit p{font-size:15.5px;margin:0}
+.ops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
+.ops>div{background:rgba(255,255,255,.45);border:1px solid var(--line);border-top:4px solid #8a3a6a;padding:14px 16px}
+.ops .when{font:14px "Forum",serif;letter-spacing:.1em;text-transform:uppercase;color:#8a3a6a}.ops h3{margin:2px 0 6px;font:700 19px "Old Standard TT",serif}.ops p{font-size:15.5px;margin:0}
+.opsq{max-width:820px;margin:20px auto 0}
+.recap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0 6px}
+.recap>div{border:1px solid var(--line);border-left:5px solid var(--rc);background:rgba(255,255,255,.35);padding:10px 14px;font-size:15px}
+.recap b{font:700 17px "Old Standard TT",serif}.recap em{display:block;margin-top:4px}
+.outc{margin:22px auto 0;max-width:820px;border:2px solid var(--gold);background:rgba(184,137,43,.12);padding:16px 20px}
+.outc h3{margin:0 0 6px;font:700 22px "Old Standard TT",serif;color:var(--gold)}.outc ul{margin:6px 0 10px 20px;padding:0}.outc li{margin:3px 0}
+.mgrp{font:700 15px "Forum",serif;letter-spacing:.14em;text-transform:uppercase;margin:26px 0 0;padding-bottom:4px;border-bottom:2px solid currentColor}
+.fnote{font-size:14px;font-style:italic;color:#cdbf9f;margin:6px 0 0}
+.eve .rtags{margin-top:14px}
+@media (max-width:900px){.ops,.recap{grid-template-columns:minmax(0,1fr)}.eq .op{font-size:32px}}
 </style>
 
 <div id="stage" aria-hidden="true"></div>
 <div id="labels"><div class="tip" id="tip" hidden></div></div>
 
 <div class="bar" id="bar">
-  <nav><a href="#top">The land</a><a href="#society">Society</a><a href="#fuseS">The fuse</a><a href="#groups">Perspectives</a><a href="#war">The war</a><a href="#model">Revolution model</a><a href="#sources">Works cited</a></nav>
-  <div class="meter" title="How much pressure for change has built up by the event you are reading"><span>Pressure for change</span><span class="gauge"><i id="gauge"></i></span><b id="when">1914</b></div>
+  <nav><a href="#top">The land</a><a href="#key">The model</a><a href="#society">Society</a><a href="#fuseS">The fuse</a><a href="#groups">Perspectives</a><a href="#model">Preconditions check</a><a href="war.html">Part two: the war →</a><a href="#sources">Works cited</a></nav>
+  <div class="meter" title="How much pressure for change has built up by the moment you are reading"><span>Pressure for change</span><span class="gauge"><i id="gauge"></i></span><b id="when">1914</b></div>
 </div>
 
 <div class="freehint" id="fullHint" hidden>Full screen is blocked inside this window. Press F11 (Windows) or Ctrl+Cmd+F (Mac), or open the page in its own browser tab.</div>
@@ -360,11 +393,9 @@ body.free .journey{pointer-events:none}
 <section class="band paper" id="key">
   <div class="wrap">
     <svg class="orn" viewBox="0 0 420 24" aria-hidden="true"><path d="M0 12h170M250 12h170" stroke="currentColor"/><path d="M170 12l20-9 20 9-20 9zM210 12l20-9 20 9-20 9z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="210" cy="12" r="3" fill="currentColor"/></svg>
-    <div class="head"><h2>How to read the causes</h2><p>Historians separate the long-term conditions that make a revolution possible from the short-term events that set it off. The colours of the Russian flag of 1914 mark them throughout.</p></div>
-    <div class="key3">
-      <div class="medal"><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="var(--blueT)" stroke="var(--cob)" stroke-width="2"/><path d="M14 44h36M18 44V30M26 44V24M34 44V28M42 44V20" stroke="var(--cob)" stroke-width="4" stroke-linecap="round"/></svg><div><span class="tag t-pre">Precondition</span><p>A long-term condition that builds discontent over years: poverty, inequality, autocracy, a backward economy. It makes revolution <i>possible</i>.</p></div></div>
-      <div class="medal"><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="var(--redT)" stroke="var(--crim)" stroke-width="2"/><path d="M35 10L20 36h11l-4 18 17-28H33z" fill="var(--crim)"/></svg><div><span class="tag t-prec">Precipitant</span><p>A short-term event that turns discontent into action: a defeat, a massacre, a bread shortage. It makes revolution <i>happen</i>.</p></div></div>
-    </div>
+    <div class="head"><h2>How to read the causes</h2><p>In 1965 the political scientist Harry Eckstein explained revolutions with a simple equation. Long-term weaknesses pile up like dry wood; a sudden shock strikes the match.</p></div>
+    <div class="eq" id="eqbox"></div>
+    <p class="eqnote">For Russia in 1917, everything that happened before the war is a <b>precondition</b>. The First World War is the <b>precipitant</b>. This page gathers the dry wood. Part two, on a separate page, follows the spark.</p>
     <p class="small mute" style="margin-top:18px;text-align:center">Russia used the Julian calendar until 1918, 13 days behind the West. Dates here are Western, with the Russian date in brackets where it matters.</p>
   </div>
 </section>
@@ -388,7 +419,7 @@ body.free .journey{pointer-events:none}
 
 <section class="fuseS" id="fuseS" aria-label="The long fuse, 1861 to 1914">
   <div class="fpin">
-    <div class="fhd"><span class="sc">1861 – 1914</span><h2>The long fuse</h2><p>Our story begins in 1914, but the causes go back decades. Scroll to burn the fuse. Blue sparks are preconditions; red are precipitants.</p></div>
+    <div class="fhd"><span class="sc">1861 – 1914</span><h2>The long fuse</h2><p>The causes of 1917 go back decades. Scroll to burn the fuse: every mark is a precondition.</p></div>
     <canvas id="wick" aria-hidden="true"></canvas>
     <div class="fcard" id="fcard" aria-live="polite"></div>
   </div>
@@ -396,28 +427,30 @@ body.free .journey{pointer-events:none}
 
 <section class="band paper" id="groups">
   <div class="wrap">
-    <div class="head"><h2>Whose Russia?</h2><p>Choose a group. What did each want in 1914, and how did the war change what they expected of the Tsar?</p></div>
+    <div class="head"><h2>Whose Russia?</h2><p>Choose a group. What did each want in 1914, and which preconditions did they feel most sharply?</p></div>
     <div class="gsel" id="gsel" role="group" aria-label="Choose a group"></div>
     <div id="gcard"></div>
   </div>
 </section>
 
-<section class="journey" id="war" data-j="war"></section>
 
-<section class="band eve">
-  <div class="wrap split">
-    <div><span class="sc" style="color:var(--gold2)">23 February (8 March) to 2 (15) March 1917</span><h2>On the eve, and the fall</h2><p>On International Women's Day, women textile workers queueing for bread in Petrograd walked out and called on the men of the Putilov and Vyborg factories to join them. Within days the garrison would refuse to fire on the crowds. Every precondition was still in place; the war had supplied the precipitants.</p><p><b>What happened next.</b> On 27 February (12 March) soldiers of the Petrograd garrison mutinied and joined the crowds. Duma leaders set up a Provisional Committee, and workers and soldiers elected the Petrograd Soviet. Nicholas tried to return to the capital, but his train was stopped at Pskov. His generals told him the army would no longer support him. On 2 (15) March 1917 he abdicated for himself and his son Alexei in favour of his brother Michael, who refused the crown the next day. After 304 years, Romanov rule was over and a Provisional Government took charge.</p><p><b>Your question:</b> was revolution inevitable by February 1917, or could the Tsar still have avoided it?</p></div>
-    <div><div class="voice"><q>The situation is serious. There is anarchy in the capital. The government is paralysed.</q><cite>Mikhail Rodzianko, President of the Duma, telegram to Nicholas II, 26 February 1917 (opening lines, as usually translated)</cite></div><div id="eveph"></div></div>
-  </div>
-</section>
 
 <section class="band paper" id="model" style="background-color:var(--paper2)">
   <div class="wrap">
-    <div class="head"><h2>A recipe for revolution?</h2><p>Crane Brinton's <i>The Anatomy of Revolution</i> (1938) found the same conditions before the English, American, French and Russian revolutions. Tick each one you can support from Russia, then use the second box for the revolution you compare.</p></div>
-    <p style="text-align:center"><span class="score" id="score">0 of 8</span> <span class="mute small">supported for Russia</span> &nbsp; <button class="reset" id="reset">Clear my notes</button></p>
+    <div class="head"><h2>Is the wood dry?</h2><p>Before you go on to the war, check your preconditions. For each of Eckstein's four kinds, tick it if you can support it from Russia before 1914, and write your best evidence. Use the second box later for the revolution you compare.</p></div>
+    <p style="text-align:center"><span class="score" id="score">0 of 4</span> <span class="mute small" id="scorel">supported for Russia</span> &nbsp; <button class="reset" id="reset">Clear my notes</button></p>
     <p class="rbtns"><button type="button" id="rcopy">Copy my recipe</button> <button type="button" id="rdl" hidden>Download as a text file</button> <span id="rmsg" class="small mute" role="status"></span></p><textarea id="rtext" hidden readonly></textarea>
     <div class="model" id="mod"></div>
-    <p class="small mute">Your clues and notes stay in this browser on this device only. Copy or download them before you switch computers.</p>
+    <p class="small mute">Your clues and notes stay in this browser on this device only, and are shared between both parts of the site. Copy or download them before you switch computers.</p>
+  </div>
+</section>
+
+<section class="band next" id="next">
+  <div class="wrap">
+    <span class="sc" style="color:var(--gold2)">Part two</span>
+    <h2>Strike the match: Russia goes to war</h2>
+    <p>By 1914 the dry wood was piled high. Now follow Russia into the First World War, the precipitant that turned these preconditions into revolution in February 1917. Your clues and notes come with you.</p>
+    <a class="gobig" href="war.html">Continue to part two: the war →</a>
   </div>
 </section>
 
@@ -600,13 +633,13 @@ const EV=[
  {y:1914,d:"Feb 1914",h:"A warning the Tsar ignored",k:"pre",g:["nob","tsar"],goals:["G5","G1"],pr:32,t:"Pyotr Durnovo, a former Interior Minister, warned Nicholas that war with Germany would strain Russia beyond breaking point and, if it went badly, lead to social revolution. Even some of the regime's own top officials feared what was coming.",src:{q:"Russia will be flung into hopeless anarchy, the issue of which cannot be foreseen.",c:"Durnovo memorandum to Nicholas II, February 1914"}},
  {y:1914,d:"28 Jun 1914",h:"Assassination in Sarajevo",k:"prec",g:["tsar"],goals:["G2"],pr:34,t:"A Bosnian Serb shot Archduke Franz Ferdinand, heir to Austria-Hungary. Russia saw itself as protector of the Slav Serbs, and Austria's threat to Serbia drew Russia in.",vid:{t:"The start of WWI (from your class slides)",u:YT+"dHSQAEam2yc"}},
  {y:1914,d:"30 Jul – 2 Aug 1914",h:"Mobilisation and war",k:"prec",g:["tsar","peas","sold"],goals:["G2","G4"],pr:30,t:"Russia ordered general mobilisation on 30 July; Germany declared war on 1 August. Next day Nicholas declared war from the Winter Palace balcony and the crowd knelt to sing 'God Save the Tsar'. Strikes stopped almost overnight, and many expected victory within months.",why:"Patriotism briefly united Russians behind the Tsar. Watch how long it lasts.",ph:{t:"Nicholas II declaring war from the balcony of the Winter Palace",u:C+"File:Nicholas_II_declaring_war_on_Germany_from_the_balcony_of_the_Winter_Palace.jpeg"},vid:{t:"Alliances and Russia in WWI",u:YT+"PAkyRyo07Hw"}},
- {y:1914,d:"Aug 1914",h:"Vodka banned, Petersburg renamed",k:"pre",g:["tsar","peas","work"],goals:["G3"],pr:32,t:"To keep soldiers sober, the Tsar banned vodka sales, giving up roughly a quarter of government income. The capital was renamed Petrograd to sound less German. The government paid for the war by printing money, which fed inflation.",why:"A precondition deepened: the state's finances weakened from the first month."},
+ {y:1914,d:"Aug 1914",h:"Vodka banned, Petersburg renamed",k:"pre",g:["tsar","peas","work"],goals:["G3"],pr:32,t:"To keep soldiers sober, the Tsar banned vodka sales, giving up roughly a quarter of government income. The capital was renamed Petrograd to sound less German. The government paid for the war by printing money, which fed inflation.",why:"The war made an old weakness worse: the state's finances weakened from the first month."},
  {y:1914,d:"26–30 Aug 1914",h:"Disaster at Tannenberg",k:"prec",g:["sold","tsar"],goals:["G1"],pr:38,t:"Russia rushed into East Prussia to help France. Germany encircled the Second Army: over 90,000 captured and about 30,000 killed or wounded. Poor planning, radio orders sent without code and generals who would not work together helped the enemy. In September the First Army was beaten at the Masurian Lakes. Russia did better against Austria, taking Lemberg.",map:"war",ph:{t:"Russian soldiers in a trench, First World War",u:C+"File:Soldiers_in_trench.jpg"}},
  {y:1914,d:"Oct–Nov 1914",h:"Turkey joins Germany",k:"prec",g:["peas","work"],goals:["G2"],pr:40,t:"The Ottoman Empire closed the Dardanelles Straits. Russia's grain exports, its main way of earning money abroad, stopped, and Allied supplies could not get in. A new front opened in the Caucasus.",map:"rail",ph:{t:"Russian soldiers at Sheykhalan, Caucasus front, 1915",u:C+"File:Russian_soldiers_Sheykhalan_1915.jpg"}},
- {y:1915,d:"Spring 1915",h:"The shell crisis",k:"pre",g:["sold","mid"],goals:["G4","G3"],pr:46,t:"Russian factories could not produce enough. Artillery was rationed to a few shells a day, and some reinforcements arrived without rifles. The War Minister, Sukhomlinov, was dismissed and later tried. Middle-class business leaders set up War Industries Committees because the government could not cope.",why:"Exposed economic backwardness, a long-term precondition, in the most visible way possible.",ph:{t:"Russian troops with Winchester rifles bought from the USA, 1916",u:C+"File:Russian_troops_with_Winchester_M1895_Rifles,_1916.jpg"}},
+ {y:1915,d:"Spring 1915",h:"The shell crisis",k:"pre",g:["sold","mid"],goals:["G4","G3"],pr:46,t:"Russian factories could not produce enough. Artillery was rationed to a few shells a day, and some reinforcements arrived without rifles. The War Minister, Sukhomlinov, was dismissed and later tried. Middle-class business leaders set up War Industries Committees because the government could not cope.",why:"The war exposed Russia's economic backwardness, a long-term precondition, in the most visible way possible.",ph:{t:"Russian troops with Winchester rifles bought from the USA, 1916",u:C+"File:Russian_troops_with_Winchester_M1895_Rifles,_1916.jpg"}},
  {y:1915,d:"May–Sep 1915",h:"The Great Retreat",k:"prec",g:["sold","min","peas"],goals:["G2","G3"],pr:55,t:"A German-Austrian breakthrough at Gorlice-Tarnów forced Russia out of Poland, Lithuania and parts of Belarus. Warsaw fell on 5 August. Russia lost around two million men killed, wounded or captured in 1915. Millions of refugees, and Jews expelled by the army, flooded east. Soldiers began to lose faith in their officers, and desertions grew.",map:"war",ph:{t:"Photos of the Great Retreat (Wikimedia Commons category)",u:C+"Category:Great_Retreat_(Russia)"}},
  {y:1915,d:"Aug 1915",h:"The Progressive Bloc",k:"pre",g:["mid","nob"],goals:["G3","G4"],pr:58,t:"Most Duma deputies, liberals and moderate conservatives, joined a Progressive Bloc asking for ministers the public could trust. Educated Russians who had once backed the government were turning against it. Nicholas responded by suspending the Duma.",why:"Misaligned expectations: loyal, moderate Russians asked for a share of power and were refused."},
- {y:1915,d:"5 Sep 1915 (23 Aug)",h:"The Tsar takes command",k:"prec",g:["tsar","sold"],goals:["G4","G1"],pr:64,t:"Against his ministers' advice (eight of them wrote begging him not to go), Nicholas made himself Commander-in-Chief and moved to army headquarters at Mogilev. He now took personal blame for every defeat, and left the government in Petrograd to Alexandra.",why:"A key precipitant: it tied the monarchy directly to military failure.",ph:{t:"Tsar Nicholas II among troops",u:C+"File:TzarNicholasAmongTroops.jpeg"},vid:{t:"Russia and WWI: how the war escalated anger",u:YT+"6vwF6EWIAKk"}},
+ {y:1915,d:"5 Sep 1915 (23 Aug)",h:"The Tsar takes command",k:"prec",g:["tsar","sold"],goals:["G4","G1"],pr:64,t:"Against his ministers' advice (eight of them wrote begging him not to go), Nicholas made himself Commander-in-Chief and moved to army headquarters at Mogilev. He now took personal blame for every defeat, and left the government in Petrograd to Alexandra.",why:"A ruler's blunder: it tied the monarchy directly to military failure.",ph:{t:"Tsar Nicholas II among troops",u:C+"File:TzarNicholasAmongTroops.jpeg"},vid:{t:"Russia and WWI: how the war escalated anger",u:YT+"6vwF6EWIAKk"}},
  {y:1915,d:"1915–1916",h:"Alexandra, Rasputin and 'ministerial leapfrog'",k:"prec",g:["tsar","church","nob"],goals:["G4","G5"],pr:70,t:"Advised by Rasputin, Alexandra had ministers hired and fired: Russia had four prime ministers in 17 months. Rumours spread that the German-born Empress and the scandalous peasant 'holy man' were betraying Russia. Nobles, generals and even members of the royal family were appalled.",src:{q:"Be Peter the Great, John the Terrible, Emperor Paul – crush them all under you.",c:"Empress Alexandra, letter to Nicholas II, December 1916"},ph:{t:"Grigori Rasputin, around 1914",u:C+"File:Rasputin_near_1914.jpg"},vid:{t:"Rasputin lyrics activity video (from your slides)",u:YT+"VmkySNDX4dU"}},
  {y:1916,d:"1916",h:"Prices soar, cities go hungry",k:"pre",g:["work","peas"],goals:["G3"],pr:76,t:"By early 1917 prices were about four times their 1914 level while wages had roughly doubled. Railways were jammed with military traffic, so grain and fuel rotted in sidings while Petrograd queued for bread in the freezing winter. Peasants held back grain because there was nothing to buy with the money. Meanwhile the rich still filled Petrograd's restaurants and theatres, and workers noticed.",why:"Inequity turned from a fact of life into daily hunger in the capital."},
  {y:1916,d:"Jun–Sep 1916",h:"Brusilov's offensive",k:"prec",g:["sold"],goals:["G1","G2"],pr:78,t:"General Brusilov's surprise attack broke the Austrian lines and took about 400,000 prisoners: Russia's best victory of the war. But it cost around a million Russian casualties, and when it ran out of steam, the army's morale collapsed. More and more soldiers deserted or refused to attack.",map:"war"},
@@ -632,23 +665,26 @@ const FUSE=[
  ["1891","Famine","Grain was exported to pay for industry ('we shall go hungry but we must export'). Up to a million died; the government banned the word 'famine'. Doctors, teachers and students who volunteered to help the starving were shocked by the government's failure, and many turned against it.","pre"],
  ["1894","Nicholas II becomes Tsar","Aged 26, poorly prepared, and sure that God had chosen him to rule as an autocrat. He refused to share power or listen to critics.","pre"],
  ["1903","The socialists split","Russia's Marxist party split into Lenin's Bolsheviks, a small party of professional revolutionaries, and the Mensheviks, who wanted a broad workers' movement.","pre"],
- ["1904–05","Russo-Japanese War","Russia, with the world's largest army, lost to Japan. Ministers had hoped a 'short victorious war' would rally the people; instead the humiliation showed the regime's weakness. The worst blow came at Tsushima in May 1905. After sailing seven months around Africa, Russia's Baltic Fleet was beaten in about 45 minutes. In under a day 21 of its 38 ships were sunk and 7 captured; only 3 reached Vladivostok. Japan lost three small torpedo boats.","prec"],
- ["Jan 1905","Bloody Sunday","Workers asking for an 8-hour day and fair wages marched peacefully with Father Gapon to the Winter Palace. Faith in the 'Little Father' Tsar was badly damaged.","prec"],
+ ["1904–05","Russo-Japanese War","Russia, with the world's largest army, lost to Japan. Ministers had hoped a 'short victorious war' would rally the people; instead the humiliation showed the regime's weakness. The worst blow came at Tsushima in May 1905. After sailing seven months around Africa, Russia's Baltic Fleet was beaten in about 45 minutes. In under a day 21 of its 38 ships were sunk and 7 captured; only 3 reached Vladivostok. Japan lost three small torpedo boats.","pre","A precipitant of the 1905 revolution. For 1917 it is a precondition: it left lasting doubts about the regime."],
+ ["Jan 1905","Bloody Sunday","Workers asking for an 8-hour day and fair wages marched peacefully with Father Gapon to the Winter Palace. Faith in the 'Little Father' Tsar was badly damaged.","pre","It set off the 1905 revolution. For 1917 it is a precondition: the anger and distrust lasted."],
  ["1905–06","October Manifesto and the Duma","The Tsar promised a parliament to end the 1905 Revolution, then limited and dissolved the Dumas when they challenged him.","pre"],
  ["1906–11","Stolypin's 'wager on the strong'","Land reform to create loyal, richer peasants, alongside harsh repression ('Stolypin's necktie'). Most peasants stayed poor and resented the richer 'kulaks' who did well. Stolypin was assassinated in 1911.","pre"],
- ["1912","Lena Goldfields massacre","Troops shot gold miners in Siberia who were striking for better pay and food, killing and wounding hundreds. A new strike wave followed, lasting into July 1914.","prec"],
- ["1913","300 years of the Romanovs","Lavish celebrations of the dynasty's tercentenary convinced Nicholas that the people loved him, even as strikes spread through the cities.","pre"]
+ ["1912","Lena Goldfields massacre","Troops shot gold miners in Siberia who were striking for better pay and food, killing and wounding hundreds. A new strike wave followed, lasting into July 1914.","pre"],
+ ["1913","300 years of the Romanovs","Lavish celebrations of the dynasty's tercentenary convinced Nicholas that the people loved him, even as strikes spread through the cities.","pre"],
+ ["Feb 1914","A warning the Tsar ignored","Pyotr Durnovo, a former Interior Minister, warned Nicholas that war with Germany would strain Russia beyond breaking point and, if it went badly, lead to social revolution: 'Russia will be flung into hopeless anarchy, the issue of which cannot be foreseen.' Even some of the regime's own top officials feared what was coming.","pre"],
+ ["Jan–Jul 1914","A summer of strikes","About 1.3 million workers struck in the first half of 1914, the most since 1905. Workers demanded better pay, an 8-hour day and the right to organise. In early July barricades went up in St Petersburg's Vyborg district while the French President was visiting. Discontent was rising before the war: the war did not create it.","pre"]
 ];
-const MODEL=[
- ["Economic and financial weakness","A government that cannot pay its way, while the country itself may be growing.","Inflation, printing money, the vodka ban, lost grain exports"],
- ["Class antagonism","Bitter divisions between social groups.","Peasants against landlords; workers against factory owners"],
- ["Intellectuals turn against the regime","Writers, teachers and professionals stop supporting the government.","The Progressive Bloc, Milyukov, the intelligentsia"],
- ["Inefficient government","The state fails at its basic jobs.","Shell crisis, transport chaos, ministerial leapfrog"],
- ["The ruling class loses confidence","Even the elite doubts the system.","Nobles kill Rasputin; grand dukes plead with the Tsar"],
- ["Rising expectations disappointed","People expect things to improve and they get worse.","The Duma after 1905, hopes of a short victorious war"],
- ["Force fails","The government cannot rely on its army and police.","Peasant soldiers, unreliable garrison, desertion"],
- ["A spark: a crisis the regime cannot handle","A precipitant that brings people onto the streets.","Bread queues and strikes in Petrograd, early 1917"]
+const FPH={12:"e0"};
+const CAT=[
+ {n:"Political",s:"Po",g:"pre",c:"#22508f",d:"How power worked, and failed: autocracy, a divided ruling class, unreliable army and police, reforms that failed or were taken back."},
+ {n:"Economic",s:"Ec",g:"pre",c:"#b8892b",d:"Money, land and food: debt and heavy taxes, land hunger, famine, rapid and uneven industrialisation."},
+ {n:"Social",s:"So",g:"pre",c:"#1e5a46",d:"How society was divided: deep class inequality, poverty and few rights, crowded cities, little chance to rise."},
+ {n:"Psychological",s:"Ps",g:"pre",c:"#6b4f8a",d:"What people felt and believed: anger and alienation, hopes raised then dashed, revolutionary ideas, a regime losing its people's trust."},
+ {n:"Specific events",s:"Ev",g:"prec",c:"#9b1c1f",d:"Sudden events that expose the regime's weakness: war or invasion, mutinies, mass strikes and food riots, financial panic."},
+ {n:"Historical accidents",s:"Ac",g:"prec",c:"#c46a1a",d:"Things nobody planned: blunders by rulers, bad harvests or harsh weather, a leader's death or absence, a protest that gets out of hand."},
+ {n:"Special operations",s:"Op",g:"prec",c:"#8a3a6a",d:"Deliberate, often secret actions: foreign money for revolutionaries, exiled leaders returning, plots, sabotage, coups."}
 ];
+const MODEL=CAT.map((c,i)=>[c.n,c.d,["Nicholas II and autocracy, the Dumas after 1905, Stolypin, ruling an empire of 11 time zones, Durnovo's warning","redemption payments, the 1891 famine, grain yields, the Donbas and Baku, the railway","the social pyramid, Petrograd's palaces and workers' districts, the land question, Russification, the Pale","Bloody Sunday, the October Manifesto, the revolutionary parties, the 1913 celebrations","mobilisation, the Great Retreat, bread queues, strikes and the garrison mutiny of 1917","Sarajevo, Tannenberg, the vodka ban, the Tsar taking command, the winter of 1916–17","Rasputin's murder, German money for revolutionaries, Lenin's sealed train"][i]]);
 const SRC={
  "Videos from the class slides":[
   ["The Russian Revolution: causes, events and outcomes (intro)",YT+"OHZ3Qww9kIY"],["Russia's geography problem",YT+"v3C_5bsdQWg"],["Geography of Russia (1)",YT+"gjcs2P9PcMg"],["Geography of Russia (2)",YT+"RT6x5GVPFG8"],["Setting the scene recap",YT+"55GvxYq9yXw"],["Nicholas and the Romanovs (start at 3:40)",YT+"2OnTLEYbkds"],["The start of WWI",YT+"dHSQAEam2yc"],["Alliances and Russia in WWI",YT+"PAkyRyo07Hw"],["Russia and WWI",YT+"6vwF6EWIAKk"],["Epic History: causes of the revolution",YT+"cV9G1QUIm7w"]],
@@ -842,6 +878,7 @@ const APATXT=[
  ["Golder, F. A. (Ed.). (1927). *Documents of Russian history, 1914–1917*. The Century Co. (Source of the Durnovo memorandum, Milyukov's Duma speech and Rodzianko's telegrams.)","https://archive.org/search?query=documents+of+russian+history+golder"],
  ["Lenin, V. I. (1974). The war and Russian Social-Democracy. In *Collected works* (Vol. 21, pp. 25–34). Progress Publishers. (Original work published 1914)","https://www.marxists.org/archive/lenin/works/1914/sep/28.htm"],
  ["Lynch, M. (2015). *Reaction and revolution: Russia 1894–1924* (4th ed.). Hodder Education.",""],
+ ["Eckstein, H. (1965). On the etiology of internal wars. *History and Theory, 4*(2), 133–163.","https://doi.org/10.2307/2504149"],
  ["Figes, O. (1996). *A people's tragedy: The Russian Revolution, 1891–1924*. Jonathan Cape. (Nicholas II's 1895 speech and Gapon's 1905 petition are quoted here in English translation.)",""],
  ["Demoscope Weekly. (n.d.). *First general census of the Russian Empire of 1897: Population by native language* [Data set].","http://www.demoscope.ru/weekly/ssp/rus_lan_97.php"],
  ["NASA Earth Observatory. (2005). *Blue Marble: Next generation* [Data set]. NASA Visible Earth.","https://visibleearth.nasa.gov/collection/1484/blue-marble"],
@@ -857,21 +894,24 @@ function apaImgRef(k){const a=APAIMG[k],p=PH[k];if(!a||!p)return null;const [au,
 const apaHTML=([s,u])=>{const t=esc(s).replace(/\*(.+?)\*/g,"<i>$1</i>");return `<li>${t}${u?` <a href="${u}" target="_blank" rel="noopener">${esc((()=>{try{return decodeURIComponent(u)}catch(e){return u}})())}</a>`:""}</li>`};
 const apaSort=l=>l.slice().sort((a,b)=>a[0].replace(/[*]/g,"").localeCompare(b[0].replace(/[*]/g,""),"en",{sensitivity:"base"}));
 /* ---------- recipe for revolution: clue collecting ---------- */
-const RING=["Money troubles","Class hatred","Thinkers turn","Government fails","Elite loses faith","Hopes dashed","Force fails","The spark"];
-const RCOL=["#b8892b","#9b1c1f","#22508f","#6b4f8a","#1e5a46","#c46a1a","#4b4038","#d23a3f"];
-const RT={g1:[3],g3:[3],g4:[1,7],g6:[0,1],g7:[1],g8:[1],g10:[3,0],g11:[0,3],g12:[1],
- f0:[1,5],f1:[2],f2:[3,2],f3:[3],f4:[2],f5:[3,5],f6:[5,1],f7:[5],f8:[1],f9:[1],
- e0:[1],e1:[4],e3:[5],e4:[0],e5:[3],e6:[0],e7:[3],e8:[6,3],e9:[2],e10:[3,4],e11:[4,3],e12:[0,1],e13:[6],e14:[1],e15:[2,4],e16:[4],e17:[7,6]};
+const PAGE="pre";
+const RING=CAT.map(c=>c.n);
+const SHOWN=PAGE==="war"?[4,5,6]:[0,1,2,3];
+const RCOL=CAT.map(c=>c.c);
+const RT={g1:[0],g3:[0],g4:[2],g6:[1,2],g7:[1,2],g8:[2],g10:[1,0],g11:[1,0],g12:[2,0],
+ f0:[2,3],f1:[3,0],f2:[1,3],f3:[0],f4:[3],f5:[0,3],f6:[3,0],f7:[0,3],f8:[2,1],f9:[2,3],f10:[3],f11:[0],f12:[2,3],
+ e2:[5,4],e3:[4],e4:[5],e5:[5,4],e6:[4],e7:[4],e8:[4],e9:[4],e10:[5],e11:[5],e12:[4],e13:[4],e14:[4],e15:[4],e16:[6],e17:[4],
+ x0:[6],x1:[4,5]};
 const RTITLE={};
 GEO.forEach((s,i)=>{if(s.h)RTITLE["g"+i]="The land · "+s.h});
 FUSE.forEach((f,i)=>{RTITLE["f"+i]=f[0]+" · "+f[1]});
-EV.forEach((e,i)=>{RTITLE["e"+i]=e.d+" · "+e.h});GROUPS.forEach((g,i)=>{RTITLE["p"+i]="Perspectives · "+g.n});
-const RKEY="ru1914-recipe";
+EV.forEach((e,i)=>{RTITLE["e"+i]=e.d+" · "+e.h});RTITLE.x0="Special operations: a hidden hand?";RTITLE.x1="Feb–Mar 1917 · On the eve, and the fall";RTITLE.fq="Final question";GROUPS.forEach((g,i)=>{RTITLE["p"+i]="Perspectives · "+g.n});
+const RKEY="ru1917-eckstein-recipe";
 let rec={};try{rec=JSON.parse(localStorage.getItem(RKEY)||"{}")||{}}catch(e){rec={}}
 const rsave=()=>{try{localStorage.setItem(RKEY,JSON.stringify(rec))}catch(e){}};
 const JAR=c=>`<svg viewBox="0 0 14 18" width="12" height="15" aria-hidden="true"><path d="M3 1h8v2.5l1.5 2v10.5a1 1 0 0 1-1 1h-9a1 1 0 0 1-1-1V5.5L3 3.5z" fill="none" stroke="${c}" stroke-width="1.4"/></svg>`;
 function rtagHTML(k){const r=RT[k];if(!r)return "";
- return `<div class="rtags" data-k="${k}"><span class="rlab">Recipe clue?</span>${r.map(i=>{const on=rec[k+"|"+i];return `<button type="button" class="rtag${on?" on":""}" data-k="${k}" data-r="${i}" style="--rc:${RCOL[i]}" aria-pressed="${!!on}" title="Does this card show: ${esc(MODEL[i][1])} Find the sentence that proves it.">${JAR(RCOL[i])}<span>${i+1} ${RING[i]}</span><b>${on?"✓":"+"}</b></button>`}).join("")}${r.filter(i=>rec[k+"|"+i]).map(i=>rnoteHTML(k,i)).join("")}</div>`}
+ return `<div class="rtags" data-k="${k}"><span class="rlab">${CAT[r[0]].g==="pre"?"Which precondition?":"Which kind of precipitant?"}</span>${r.map(i=>{const on=rec[k+"|"+i];return `<button type="button" class="rtag${on?" on":""}" data-k="${k}" data-r="${i}" style="--rc:${RCOL[i]}" aria-pressed="${!!on}" title="${esc(CAT[i].n)}: ${esc(CAT[i].d)} Find the sentence that proves it.">${JAR(RCOL[i])}<span>${RING[i]}</span><b>${on?"✓":"+"}</b></button>`}).join("")}${r.filter(i=>rec[k+"|"+i]).map(i=>rnoteHTML(k,i)).join("")}</div>`}
 const rnoteHTML=(k,i)=>`<label class="rnote" data-r="${i}"><span>Why does it fit “${RING[i]}”?</span><input type="text" data-k="${k}" data-r="${i}" value="${esc(rec[k+"|"+i].n||"")}" placeholder="one line in your own words (optional)"></label>`;
 const rok=x=>{const [k,i]=x.split("|");return !!(RT[k]&&RT[k].includes(+i))};
 function rcount(i){return Object.keys(rec).filter(x=>rok(x)&&+x.split("|")[1]===i).length}
@@ -883,13 +923,13 @@ document.addEventListener("click",e=>{const b=e.target.closest(".rtag");if(!b)re
 document.addEventListener("input",e=>{const t=e.target;if(!t.closest(".rnote"))return;const id=t.dataset.k+"|"+t.dataset.r;if(!rec[id])return;rec[id].n=t.value;rsave();if(typeof renderClues==="function")renderClues(true)});
 /* tracker */
 const jarsEl=document.createElement("div");jarsEl.id="jars";jarsEl.hidden=true;
-jarsEl.innerHTML=`<button type="button" class="jhead" aria-expanded="false"><span>Recipe<span class="jx"> for revolution</span></span><b id="jn">0 / 8</b></button><div class="jrow">${RING.map((n,i)=>`<button type="button" class="jar" data-r="${i}" title="${i+1}. ${n}" style="--rc:${RCOL[i]}"><i></i><span>${i+1}</span></button>`).join("")}</div><p class="jhelp">Tap a coloured <b>+</b> tag on a card to collect a clue. Tap a jar to see it.</p><div class="jdraw" hidden></div>`;
+jarsEl.innerHTML=`<button type="button" class="jhead" aria-expanded="false"><span>${PAGE==="war"?"Precipitants":"Preconditions"}</span><b id="jn">0 / ${SHOWN.length}</b></button><div class="jrow" style="--n:${SHOWN.length}">${SHOWN.map(i=>`<button type="button" class="jar" data-r="${i}" title="${RING[i]}" style="--rc:${RCOL[i]}"><i></i><span>${CAT[i].s}</span></button>`).join("")}</div><p class="jhelp">Tap a coloured <b>+</b> tag on a card to collect a clue. Tap a jar to see it.</p><div class="jdraw" hidden></div>`;
 document.body.appendChild(jarsEl);
 document.addEventListener("pointerdown",e=>{if(!e.target.closest("#jars")){const d=jarsEl.querySelector(".jdraw");if(!d.hidden){d.hidden=true;jarsEl.querySelector(".jhead").setAttribute("aria-expanded","false")}}});
-function rJars(){let have=0;RING.forEach((_,i)=>{const n=rcount(i);if(n)have++;const j=jarsEl.querySelector(`.jar[data-r="${i}"]`);j.style.setProperty("--f",Math.min(n,3)/3);j.title=`${i+1}. ${RING[i]}: ${n} clue${n===1?"":"s"}`});$("#jn").textContent=`${have} / 8`;if(!jarsEl.querySelector(".jdraw").hidden)rDraw()}
+function rJars(){let have=0;SHOWN.forEach(i=>{const n=rcount(i);if(n)have++;const j=jarsEl.querySelector(`.jar[data-r="${i}"]`);j.style.setProperty("--f",Math.min(n,3)/3);j.title=`${RING[i]}: ${n} clue${n===1?"":"s"}`});$("#jn").textContent=`${have} / ${SHOWN.length}`;if(!jarsEl.querySelector(".jdraw").hidden)rDraw()}
 function rDraw(focus){const d=jarsEl.querySelector(".jdraw");
- d.innerHTML=RING.map((n,i)=>{const ks=Object.keys(rec).filter(x=>rok(x)&&+x.split("|")[1]===i).sort((a,b)=>rec[a].t-rec[b].t);
-  return `<div class="jd${focus===i?" foc":""}" style="--rc:${RCOL[i]}"><b>${i+1}. ${n}</b> <span class="mute">${esc(MODEL[i][1])}</span>${ks.length?`<ul>${ks.map(x=>`<li>${esc(RTITLE[x.split("|")[0]]||"")}${rec[x].n?` <em>${esc(rec[x].n)}</em>`:""}</li>`).join("")}</ul>`:`<p class="mute">No clues yet. Watch for the “${n}” tag on the cards.</p>`}</div>`}).join("")+`<a class="jgo" href="#model">Open my full recipe ↓</a>`;
+ d.innerHTML=SHOWN.map(i=>{const n=RING[i];const ks=Object.keys(rec).filter(x=>rok(x)&&+x.split("|")[1]===i).sort((a,b)=>rec[a].t-rec[b].t);
+  return `<div class="jd${focus===i?" foc":""}" style="--rc:${RCOL[i]}"><b>${n}</b> <span class="mute">${esc(CAT[i].d)}</span>${ks.length?`<ul>${ks.map(x=>`<li>${esc(RTITLE[x.split("|")[0]]||"")}${rec[x].n?` <em>${esc(rec[x].n)}</em>`:""}</li>`).join("")}</ul>`:`<p class="mute">No clues yet. Watch for the “${n}” tag on the cards.</p>`}</div>`}).join("")+`<a class="jgo" href="#model">${PAGE==="war"?"Open the full model ↓":"Open my preconditions check ↓"}</a>`;
  if(focus!=null){const f=d.querySelector(".foc");if(f)f.scrollIntoView({block:"nearest"})}}
 jarsEl.addEventListener("click",e=>{const d=jarsEl.querySelector(".jdraw"),h=jarsEl.querySelector(".jhead");const j=e.target.closest(".jar");
  if(e.target.closest(".jgo")){d.hidden=true;h.setAttribute("aria-expanded","false");return}
@@ -897,13 +937,14 @@ jarsEl.addEventListener("click",e=>{const d=jarsEl.querySelector(".jdraw"),h=jar
  if(e.target.closest(".jhead")){d.hidden=!d.hidden;h.setAttribute("aria-expanded",String(!d.hidden));if(!d.hidden)rDraw()}});
 {const vis=new Set();const io=new IntersectionObserver(es=>{es.forEach(x=>{x.isIntersecting?vis.add(x.target.id):vis.delete(x.target.id)});jarsEl.hidden=!vis.size;if(!vis.size){jarsEl.querySelector(".jdraw").hidden=true}},{threshold:0});
  ["top","fuseS","war"].forEach(id=>{const el=document.getElementById(id);if(el)io.observe(el)})}
-const heroRecipe=()=>`<div class="hrec"><span class="sc">Your mission as you scroll</span><p>Historian Crane Brinton (1938) argued that revolutions need a <b>recipe</b> of eight ingredients, listed below. Your job is to find evidence of each one in Russia.</p><ol class="hsteps"><li>Many cards end with <b>Recipe clue?</b> and one or two coloured tags. If you agree the card is evidence, tap the tag (<b>+</b> turns to <b>✓</b>).</li><li>Write one line on why it fits in the box that opens. This is optional, but it is your evidence later.</li><li>The <b>Recipe for revolution</b> jars at the top right fill up. <b>3 / 8</b> means you have clues for three of the eight ingredients. Tap a jar to see its clues.</li><li>Everything you collect gathers in the <b>A recipe for revolution?</b> section near the end (<b>Revolution model</b> in the top menu), where you can copy or download it. It saves in this browser only.</li></ol><ol>${RING.map((n,i)=>`<li style="--rc:${RCOL[i]}">${JAR(RCOL[i])}<span><b>${n}</b> ${esc(MODEL[i][1])}</span></li>`).join("")}</ol></div>`;
+const heroRecipe=()=>`<div class="hrec"><span class="sc">Your mission as you scroll</span><p>Harry Eckstein (1965) explained revolutions with an equation: <b>preconditions + precipitants = revolution</b>. Preconditions are the dry wood, weaknesses that build up over decades. Precipitants are the spark. On this page you collect evidence of Russia's four kinds of preconditions. The spark, the First World War, comes in part two.</p><ol class="hsteps"><li>Many cards end with <b>Which precondition?</b> and one or two coloured tags. If you agree the card is evidence, tap the tag (<b>+</b> turns to <b>✓</b>).</li><li>Write one line on why it fits in the box that opens. This is optional, but it is your evidence later.</li><li>The <b>Preconditions</b> jars at the top right fill up. <b>3 / 4</b> means you have clues for three of the four kinds. Tap a jar to see its clues.</li><li>Everything you collect gathers in <b>Is the wood dry?</b> near the end of this page, where you can copy or download it. It saves in this browser only.</li></ol><ol>${SHOWN.map(i=>`<li style="--rc:${RCOL[i]}">${JAR(RCOL[i])}<span><b>${RING[i]}</b> ${esc(CAT[i].d)}</span></li>`).join("")}</ol></div>`;
 /* summary in the model section */
 function cluesFor(i){return Object.keys(rec).filter(x=>rok(x)&&+x.split("|")[1]===i).sort((a,b)=>rec[a].t-rec[b].t)}
 function renderClues(soft){document.querySelectorAll(".mclues").forEach(el=>{const i=+el.dataset.i,ks=cluesFor(i);
- el.innerHTML=ks.length?`<span class="lbl">Clues you collected (${ks.length})</span><ul>${ks.map(x=>`<li>${esc(RTITLE[x.split("|")[0]]||"")}${rec[x].n?`: <em>${esc(rec[x].n)}</em>`:""}</li>`).join("")}</ul>`:`<span class="lbl">Clues you collected</span><p class="mute small">None yet. Tap the “${RING[i]}” tags as you scroll.</p>`})}
-function recipeText(){const L=["MY RECIPE FOR REVOLUTION: RUSSIA 1914–1917","Y11 Causes of revolution · Crane Brinton's eight conditions",""];
- RING.forEach((n,i)=>{const s=(typeof saved!=="undefined"&&saved[i])||{};L.push(`${i+1}. ${MODEL[i][0]} ${s.c?"[supported]":"[not yet]"}`);
+ el.innerHTML=ks.length?`<span class="lbl">Clues you collected (${ks.length})</span><ul>${ks.map(x=>`<li>${esc(RTITLE[x.split("|")[0]]||"")}${rec[x].n?`: <em>${esc(rec[x].n)}</em>`:""}</li>`).join("")}</ul>`:`<span class="lbl">Clues you collected</span><p class="mute small">None yet. Tap the “${RING[i]}” tags as you scroll${CAT[i].g==="pre"?" in part one":" in part two"}.</p>`})}
+function recipeText(){const L=["MY RECIPE FOR REVOLUTION: RUSSIA 1917","Y11 Causes of revolution · Eckstein's model: preconditions + precipitants = revolution",""];
+ RING.forEach((n,i)=>{if(i===0)L.push("PRECONDITIONS: THE DRY WOOD (before 1914)","");if(i===4)L.push("PRECIPITANTS: THE SPARK (the First World War)","");
+  const s=(typeof saved!=="undefined"&&saved[i])||{};L.push(`${n}: ${s.c?"[supported]":"[not yet]"}`);
   cluesFor(i).forEach(x=>L.push(`   - ${RTITLE[x.split("|")[0]]||""}${rec[x].n?": "+rec[x].n:""}`));
   if(s.r)L.push(`   Evidence from Russia: ${s.r}`);if(s.o)L.push(`   Evidence from my comparison revolution: ${s.o}`);L.push("")});
   return L.join("\n")+thinkText()}
@@ -1184,7 +1225,7 @@ document.addEventListener("click",e=>{const b=e.target.closest(".tsar .topts but
 /* ---------------- static sections ---------------- */
 if($("#goals"))$("#goals").innerHTML=Object.entries(GOALS).map(([k,v])=>`<li><span class="tag t-g">${k}</span><span>${v}</span></li>`).join("");
 const NAT=[["Russians",44,"#9b1c1f"],["Ukrainians",17,"#b8892b"],["Poles",6,"#22508f"],["Belarusians",5,"#1e5a46"],["Jews",4,"#5b3f78"],["Kazakhs, Kyrgyz",3,"#a8642a"],["Tatars",3,"#2f7a7a"],["Others (100+ groups)",18,"#7d6e5a"]];
-$("#nat").innerHTML=NAT.map(([n,v,c])=>`<div class="rb"><span>${n}</span><span class="bar2" style="width:${Math.max(v/44*100,6)}%;background:${c}"></span><span class="v">${v}%</span></div>`).join("");
+if($("#nat"))$("#nat").innerHTML=NAT.map(([n,v,c])=>`<div class="rb"><span>${n}</span><span class="bar2" style="width:${Math.max(v/44*100,6)}%;background:${c}"></span><span class="v">${v}%</span></div>`).join("");
 
 /* group emblems */
 const EMB={
@@ -1205,43 +1246,49 @@ function renderG(){
  const G=GROUPS[gIdx];
  $("#gsel").innerHTML=GROUPS.map((g,i)=>`<button aria-pressed="${i===gIdx}" data-i="${i}">${emb(g.k)}<span>${esc(g.n)}</span></button>`).join("");
  const v=G.voice;
- $("#gcard").innerHTML=`<div class="gcard"><div><div class="gtitle">${emb(G.k)}<div><span class="share">${esc(G.share)}</span><h3>${esc(G.n)}</h3></div></div><dl><dt>Who</dt><dd>${esc(G.who)}</dd><dt>Life in 1914</dt><dd>${esc(G.life)}</dd><dt>What they wanted</dt><dd>${esc(G.want)}</dd><dt>How the war changed things</dt><dd>${esc(G.war)}</dd></dl></div>
+ $("#gcard").innerHTML=`<div class="gcard"><div><div class="gtitle">${emb(G.k)}<div><span class="share">${esc(G.share)}</span><h3>${esc(G.n)}</h3></div></div><dl><dt>Who</dt><dd>${esc(G.who)}</dd><dt>Life in 1914</dt><dd>${esc(G.life)}</dd><dt>What they wanted</dt><dd>${esc(G.want)}</dd></dl></div>
  <div>${GROUPPH[gIdx]?phHTML(GROUPPH[gIdx],"gph"):""}<div class="voice">${v.q?`<q>${esc(v.q)}</q>`:`<p class="sum"><b>Summary, not a quotation:</b> ${esc(v.sum)}</p>`}<cite>${esc(v.c)}</cite></div><p class="ask"><b>Perspective prompt</b><br>${esc(G.ask)}</p>${ansHTML("p"+gIdx,G.ask)}</div></div>`;
 }
-$("#gsel").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;gIdx=+b.dataset.i;renderG()});
-renderG();
+if($("#gsel")){$("#gsel").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;gIdx=+b.dataset.i;renderG()});renderG()}
+if($("#hitg"))$("#hitg").innerHTML=GROUPS.map(g=>`<div><div class="ht">${emb(g.k)}<div><h3>${esc(g.n)}</h3><span class="share">${esc(g.share)}</span></div></div><p>${esc(g.war)}</p></div>`).join("");
+{const q="Did any special operation cause the February Revolution? What does your answer suggest about how much the war's events, and chance, mattered instead?";const el=$("#opsq");if(el)el.innerHTML=`<p class="think"><b>Think</b><br>${esc(q)}</p>${ansHTML("x0",q)}${rtagHTML("x0")}`}
+{const el=$("#everec");if(el)el.innerHTML=rtagHTML("x1")}
+{const el=$("#finalq");if(el)el.innerHTML=ansHTML("fq","Which mattered more in February 1917, the dry wood or the spark? Could either have caused a revolution without the other?")}
+{const el=$("#eqbox");if(el)el.innerHTML=`<div class="pre"><span class="sub">Stage 1 · the dry wood</span><h3>Preconditions</h3><p class="small">Long-term weaknesses that build up over decades.</p><ul class="cats">${[0,1,2,3].map(i=>`<li style="--rc:${RCOL[i]}"><i></i><span><b>${RING[i]}</b> ${esc(CAT[i].d)}</span></li>`).join("")}</ul></div><div class="op">+</div><div class="prec"><span class="sub">Stage 2 · the spark</span><h3>Precipitants</h3><p class="small">Sudden shocks that expose the regime's weakness and trigger action.</p><ul class="cats">${[4,5,6].map(i=>`<li style="--rc:${RCOL[i]}"><i></i><span><b>${RING[i]}</b> ${esc(CAT[i].d)}</span></li>`).join("")}</ul></div><div class="op">=</div><div class="rev" style="flex-grow:.6"><span class="sub">The outcome</span><h3>Revolution</h3><p class="small">The tipping point: the state loses control of its armed forces, mass action overthrows the regime, and power and society are rapidly transformed.</p></div>`}
 
 /* model */
-const KEY="ru1914-model";
+const KEY="ru1917-eckstein-model";
 let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){saved={}}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}};
 function renderM(){
- $("#mod").innerHTML=MODEL.map(([h,d,hint],i)=>{const s=saved[i]||{};return `<div class="mi"><label class="row"><input type="checkbox" id="m${i}c" data-i="${i}" ${s.c?"checked":""}>${i+1}. ${esc(h)}</label><p>${esc(d)} <span class="mute">Look at: ${esc(hint)}.</span></p>
- <div class="mclues" data-i="${i}"></div><label class="lbl" for="m${i}r">Evidence from Russia, 1914–17</label><textarea id="m${i}r" data-i="${i}" data-f="r" placeholder="a date, a figure, a source">${esc(s.r||"")}</textarea>
+ $("#mod").innerHTML=SHOWN.map(i=>{const [h,d,hint]=MODEL[i];const s=saved[i]||{};return `<div class="mi" style="border-top:5px solid ${RCOL[i]}"><label class="row"><input type="checkbox" id="m${i}c" data-i="${i}" ${s.c?"checked":""}>${esc(h)}</label><p>${esc(d)} <span class="mute">Look at: ${esc(hint)}.</span></p>
+ <div class="mclues" data-i="${i}"></div><label class="lbl" for="m${i}r">Evidence from Russia, ${CAT[i].g==="pre"?"before 1914":"1914–17"}</label><textarea id="m${i}r" data-i="${i}" data-f="r" placeholder="a date, a figure, a source">${esc(s.r||"")}</textarea>
  <label class="lbl" for="m${i}o">Evidence from the revolution you compare</label><textarea id="m${i}o" data-i="${i}" data-f="o" placeholder="fill in later in the unit">${esc(s.o||"")}</textarea></div>`}).join("");
- score();renderClues();
+  score();renderClues();renderRecap();
 }
-function score(){const n=MODEL.filter((_,i)=>saved[i]&&saved[i].c).length;$("#score").textContent=`${n} of 8`}
+function renderRecap(){const el=$("#recap");if(!el)return;el.innerHTML=[0,1,2,3].map(i=>{const s=saved[i]||{},n=cluesFor(i).length;return `<div style="--rc:${RCOL[i]}"><b>${esc(RING[i])}</b> · ${s.c?"supported ✓":"not ticked yet"} · ${n} clue${n===1?"":"s"}${s.r?`<em>${esc(s.r)}</em>`:""}</div>`}).join("")}
+function score(){const n=SHOWN.filter(i=>saved[i]&&saved[i].c).length;$("#score").textContent=`${n} of ${SHOWN.length}`;$("#scorel").textContent=PAGE==="war"?"kinds of precipitant supported for Russia":"preconditions supported for Russia"}
 $("#mod").addEventListener("input",e=>{const t=e.target,i=t.dataset.i;if(i==null)return;saved[i]=saved[i]||{};if(t.type==="checkbox")saved[i].c=t.checked;else saved[i][t.dataset.f]=t.value;save();score()});
-$("#reset").addEventListener("click",()=>{const b=$("#reset");if(b.dataset.armed){saved={};save();rec={};rsave();rJars();document.querySelectorAll(".rtags").forEach(el=>{el.outerHTML=rtagHTML(el.dataset.k)});renderM();b.textContent="Clear my notes";delete b.dataset.armed}else{b.dataset.armed=1;b.textContent="Tap again to clear everything"}});
+$("#reset").addEventListener("click",()=>{const b=$("#reset");if(b.dataset.armed){saved={};save();rec={};rsave();rJars();document.querySelectorAll(".rtags").forEach(el=>{el.outerHTML=rtagHTML(el.dataset.k)});renderM();renderRecap();b.textContent="Clear my notes";delete b.dataset.armed}else{b.dataset.armed=1;b.textContent="Tap again to clear everything"}});
 renderM();
-{const used=Object.keys(PH).filter(k=>!["v_pea","v_wk","r8","r4"].includes(k));const imgs=apaSort(used.map(apaImgRef).filter(Boolean));
+{const used=Object.keys(PH).filter(k=>!["v_pea","v_wk","r8","r4"].includes(k)).filter(k=>PAGE==="war"?(/^e\d/.test(k)&&k!=="e0"&&k!=="e1")||k==="abd":!(/^e\d/.test(k)||k==="abd")||k==="e0");const imgs=apaSort(used.map(apaImgRef).filter(Boolean));
 const sec=(h,l,cls)=>`<div${cls?` class="${cls}"`:""}><h3>${h}</h3><ul class="apa">${l.map(apaHTML).join("")}</ul></div>`;
 $("#cols").innerHTML=sec("Images",imgs,"phl")+sec("Videos",apaSort(APAVID))+sec("Archive film",apaSort(APAFILM))+sec("Documents, books and data",apaSort(APATXT))+
 `<div style="grid-column:1/-1" class="small mute">Map: relief and winter imagery from NASA (Blue Marble), elevation from NASA/NOAA data, rivers, lakes and coastlines from Natural Earth; the 1914 border is drawn approximately. Sounds (steam train, artillery, falling shells) are generated in the browser, not period recordings. Figures: 1897 census; social classes from Michael Lynch; nationality and yield figures from the class slides. War figures are rounded estimates and historians' numbers vary. Quotations are in common English translations.</div>`;}
 
 /* ---------------- journey cards ---------------- */
 const geoEl=$("#top"),warEl=$("#war");
-geoEl.innerHTML=GEO.map((s,i)=>s.hero?`<div class="step hero"><div class="card"><span class="sc" style="color:var(--gold2)">Y11 · Causes of revolution</span><h1>Russia, 1914–1917<em>An empire under strain</em></h1><p>Before we follow Russia into the Great War, fly over the land itself. Size, climate, distance and a hundred peoples shaped every problem the Tsar faced.</p><div class="facts"><div><b>22.8m</b>square kilometres</div><div><b>~170m</b>people in 1914</div><div><b>11</b>time zones</div><div><b>82%</b>peasants</div></div>${heroRecipe()}<div class="scrollhint">Scroll to begin the journey ↓</div></div></div>`:
+if(geoEl)geoEl.innerHTML=GEO.map((s,i)=>s.hero?`<div class="step hero"><div class="card"><span class="sc" style="color:var(--gold2)">Y11 · Causes of revolution · Part one</span><h1>Russia before 1917<em>An empire under strain</em></h1><p>Why did Russia have a revolution in 1917? Start with the long-term causes. Fly over the land itself: size, climate, distance and a hundred peoples shaped every problem the Tsar faced.</p><div class="facts"><div><b>22.8m</b>square kilometres</div><div><b>~170m</b>people in 1914</div><div><b>11</b>time zones</div><div><b>82%</b>peasants</div></div>${heroRecipe()}<div class="scrollhint">Scroll to begin the journey ↓</div></div></div>`:
  `<div class="step"><div class="card"><span class="kick">${esc(s.k)}</span><h3>${esc(s.h)}</h3>${phHTML("g"+i)}<p>${esc(s.t)}</p>${statHTML("g"+i)}${s.scale?areaHTML():""}${rtagHTML("g"+i)}<p class="think"><b>Think</b><br>${esc(s.q)}</p>${ansHTML("g"+i,s.q)}</div></div>`).join("");
 const ICP=`<svg width="20" height="16" viewBox="0 0 20 16" aria-hidden="true"><rect x=".5" y=".5" width="19" height="15" fill="#f3ead7" stroke="#1d1611"/><circle cx="6" cy="5.5" r="2" fill="#b8892b"/><path d="M1 15l6-6 4 4 3-3 5 5z" fill="#1d1611"/></svg>`;
 const ICV=`<svg width="20" height="16" viewBox="0 0 20 16" aria-hidden="true"><rect width="20" height="16" rx="3" fill="#9b1c1f"/><path d="M8 4l6 4-6 4z" fill="#fff"/></svg>`;
-warEl.innerHTML=`<div class="step" style="min-height:80vh"><div class="card"><span class="kick">Part two</span><h3>From war fever to bread queues</h3><p>Now the war. Scroll through eighteen moments from 1914 to early 1917 and watch the front lines move across the map. The gauge at the top shows the pressure building towards revolution.</p><p class="think"><b>As you read</b><br>Sort each event: is it a long-term precondition, or a precipitant that turned discontent into action?</p></div></div>`+
- EV.map((e,i)=>{const tag=e.k==="prec"?`<span class="tag t-prec" title="A precipitant: a short-term trigger that turned discontent into action">Precipitant (trigger)</span>`:`<span class="tag t-pre" title="A precondition: a long-term cause that built up discontent">Precondition (long-term cause)</span>`;
+const preHave=[0,1,2,3].filter(i=>cluesFor(i).length).length;
+if(warEl)warEl.innerHTML=`<div class="step" style="min-height:90vh"><div class="card"><span class="sc" style="color:var(--crim)">Y11 · Causes of revolution · Part two</span><h3 style="font-size:clamp(28px,3.4vw,40px)">The spark: Russia at war, 1914–1917</h3><p>In part one you gathered the dry wood: the political, economic, social and psychological preconditions that built up before 1914. ${preHave?`You found clues for <b>${preHave} of the 4</b>.`:`<a href="index.html" style="color:var(--crim)">Start with part one</a> if you have not done it yet.`}</p><p>Eckstein calls the shock that sets the wood alight the <b>precipitant</b>. For Russia in 1917, the precipitant was the First World War. Scroll through sixteen moments from 1914 to early 1917 and watch the front lines move across the map. The gauge at the top shows the pressure building towards revolution.</p><p class="think"><b>As you read</b><br>Decide what kind of precipitant each moment is, using the coloured tags. Notice too how the war made the old preconditions worse.</p><ul class="cats">${[4,5,6].map(i=>`<li style="--rc:${RCOL[i]}"><i></i><span><b>${RING[i]}</b> ${esc(CAT[i].d)}</span></li>`).join("")}</ul></div></div>`+
+ EV.map((e,i)=>{if(i<2)return "";const tag="";
   const md=[];if(e.vid)md.push(`<a href="${e.vid.u}" target="_blank" rel="noopener">${ICV}Video: ${esc(e.vid.t)}</a>`);
   return `<div class="step" data-i="${i}"><div class="card"><span class="when">${esc(e.d)}</span><h3>${esc(e.h)}</h3><div class="tags">${tag}</div>${phHTML("e"+i)}<p>${esc(e.t)}</p>${statHTML("e"+i)}${e.why?`<p class="why"><b>Why it matters:</b> ${esc(e.why)}</p>`:""}${e.src?`<div class="src"><q>${esc(e.src.q)}</q><cite>${esc(e.src.c)}</cite></div>`:""}${md.length?`<div class="media">${md.join("")}</div>`:""}${tsarHTML("e"+i)}<p class="think"><b>Think</b><br>${esc(WARQ)}</p>${ansHTML("e"+i,WARQ)}${rtagHTML("e"+i)}</div></div>`}).join("");
-const WAR=[{cam:{c:[28,53],d:34,t:32,h:0},intro:1}].concat(EV.map((e,i)=>{const w=WARCAM[i];return {cam:{c:w.c,d:w.d,t:w.t,h:w.h},foc:w.foc||[],front:w.front||0,battles:w.battles||[],mk:w.mk||[],rail:w.rail?1:0,pr:e.pr,d:e.d,ei:i}}));
-const J=[{el:geoEl,steps:GEO,type:"geo"},{el:warEl,steps:WAR,type:"war"}];
+const WAR=[{cam:{c:[28,53],d:34,t:32,h:0},intro:1}].concat(EV.map((e,i)=>{const w=WARCAM[i];return {cam:{c:w.c,d:w.d,t:w.t,h:w.h},foc:w.foc||[],front:w.front||0,battles:w.battles||[],mk:w.mk||[],rail:w.rail?1:0,pr:e.pr,d:e.d,ei:i}}).slice(2));
+const J=[geoEl&&{el:geoEl,steps:GEO,type:"geo"},warEl&&{el:warEl,steps:WAR,type:"war"}].filter(Boolean);
 
 /* ---------------- 3D map ---------------- */
 const stage=$("#stage"),labels=$("#labels"),tip=$("#tip"),ctrls=$("#ctrls");
@@ -1474,21 +1521,21 @@ $("#bSound").addEventListener("click",()=>{sndOn=!sndOn;const b=$("#bSound");b.s
   {n:"Industrial workers",ph:"v_wk3",w:88,pc:"4%",q:"We work for you",d:"Factory workers, miners and railwaymen, packed into the cities on long hours and low pay. Few, but concentrated in Petrograd and Moscow.",c:"#22508f",in:"12%",f:Array.from({length:4},()=>["wk","Factory worker"])},
   {n:"Peasants",ph:"r5",w:100,pc:"82%",q:"We feed you",d:"Most were former serfs or their children, farming small strips with wooden ploughs and paying redemption fees until 1907.",c:"#7a5a2e",in:"0%",f:Array.from({length:82},(_,i)=>[i%2?"pw":"pm",i%2?"Peasant woman":"Peasant man"])}
  ];
- $("#ladder").innerHTML=TIERS.map(t=>`<div class="tier"><div class="tl"><b>${t.n}</b> <span class="pc">${t.pc}</span><q>${t.q}</q><small>${t.d}</small></div><div class="band2 bp" style="--tc:${t.c};--in:7%;width:${t.w}%">${t.phs?`<div class="bpair">${t.phs.map(k=>`<img class="bimg" src="ph/${k}.jpg" alt="${esc(PH[k][0])}">`).join("")}</div>`:t.ph?`<img class="bimg" style="object-position:50% ${t.op||"30%"}" src="ph/${t.ph}.jpg" alt="${esc(PH[t.ph][0])}">`:""}<div class="bfig">${t.f.map(([k,ti],i)=>fig(k,ti).replace('class="pf"',`class="pf${i===t.half?" half":""}"`)).join("")}</div></div></div>`).join("");
+ if($("#ladder"))$("#ladder").innerHTML=TIERS.map(t=>`<div class="tier"><div class="tl"><b>${t.n}</b> <span class="pc">${t.pc}</span><q>${t.q}</q><small>${t.d}</small></div><div class="band2 bp" style="--tc:${t.c};--in:7%;width:${t.w}%">${t.phs?`<div class="bpair">${t.phs.map(k=>`<img class="bimg" src="ph/${k}.jpg" alt="${esc(PH[k][0])}">`).join("")}</div>`:t.ph?`<img class="bimg" style="object-position:50% ${t.op||"30%"}" src="ph/${t.ph}.jpg" alt="${esc(PH[t.ph][0])}">`:""}<div class="bfig">${t.f.map(([k,ti],i)=>fig(k,ti).replace('class="pf"',`class="pf${i===t.half?" half":""}"`)).join("")}</div></div></div>`).join("");
 }
 /* ---------- the long fuse ---------- */
-{
+if($("#fuseS")){
  const sec=$("#fuseS"),cv=$("#wick"),card=$("#fcard"),N=FUSE.length;
  sec.style.height=(N+2)*58+"vh";
- const END={d:"August 1914",h:"The powder keg",t:"Russia went to war in 1914 with every one of these problems unsolved. The fuse had been burning for fifty years. Scroll on to see whose Russia it was, and how the war became the spark.",k:"end"};
- const START={d:"Before you scroll",h:"Light the fuse",t:"Each mark on the fuse is a cause of revolution from before 1914. As the flame reaches it, read what happened and decide: did it add fuel, or was it a spark?",k:"start"};
+ const END={d:"August 1914",h:"The powder keg",t:"Russia went to war in 1914 with every one of these preconditions in place. The fuse had been burning for fifty years: in Eckstein's terms, the wood was dry. Scroll on to see whose Russia it was. The spark, the war, comes in part two.",k:"end"};
+ const START={d:"Before you scroll",h:"Light the fuse",t:"Each mark on the fuse is a precondition for 1917, from before the war. As the flame reaches it, read what happened and decide which kind it is: political, economic, social or psychological.",k:"start"};
  const fr=i=>(i+1)/(N+1.4);
  let shown=-2,W=0,H=0,dpr=1,sparks=[],lastT=performance.now(),flame=1,boom=0;
  function size(){dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr}
  addEventListener("resize",size);size();
  const x0=()=>Math.max(24,W*.03),x1=()=>W-Math.max(70,W*.08),pt=f=>{const x=x0()+(x1()-x0())*f;return [x,H*.46+Math.sin(f*Math.PI*5)*H*.09]};
- function setCard(i){if(i===shown)return;shown=i;const e=i<0?START:(i>=N?END:{d:FUSE[i][0],h:FUSE[i][1],t:FUSE[i][2],k:FUSE[i][3]});
-  card.classList.add("swap");setTimeout(()=>{const tag=e.k==="prec"?`<span class="tag t-prec">Precipitant</span>`:e.k==="pre"?`<span class="tag t-pre">Precondition</span>`:"";card.innerHTML=`<span class="ct">${i>=0&&i<N?(i+1)+" / "+N:""}</span><span class="d">${esc(e.d)}</span> ${tag}<h3>${esc(e.h)}</h3>${PH["f"+i]?`<img class="fph" src="ph/f${i}.jpg" alt="${esc(PH["f"+i][0])}" title="${esc(PH["f"+i][0])}">`:""}<p>${esc(e.t)}</p>${PH["f"+i]?`<small class="fcap">Photo: ${esc(PH["f"+i][0])}</small>`:""}${i>=0&&i<N?rtagHTML("f"+i):""}`;card.classList.remove("swap")},180)}
+ function setCard(i){if(i===shown)return;shown=i;const e=i<0?START:(i>=N?END:{d:FUSE[i][0],h:FUSE[i][1],t:FUSE[i][2],k:FUSE[i][3],note:FUSE[i][4]}),fk=FPH[i]||"f"+i;
+  card.classList.add("swap");setTimeout(()=>{const tag=e.k==="prec"?`<span class="tag t-prec">Precipitant</span>`:e.k==="pre"?`<span class="tag t-pre">Precondition</span>`:"";card.innerHTML=`<span class="ct">${i>=0&&i<N?(i+1)+" / "+N:""}</span><span class="d">${esc(e.d)}</span> ${tag}<h3>${esc(e.h)}</h3>${i>=0&&PH[fk]?`<img class="fph" src="ph/${fk}.jpg" alt="${esc(PH[fk][0])}" title="${esc(PH[fk][0])}">`:""}<p>${esc(e.t)}</p>${e.note?`<p class="fnote">${esc(e.note)}</p>`:""}${i>=0&&PH[fk]?`<small class="fcap">Photo: ${esc(PH[fk][0])}</small>`:""}${i>=0&&i<N?rtagHTML("f"+i):""}`;card.classList.remove("swap")},180)}
  function draw(now){
   const dt=Math.min((now-lastT)/1000,.1);lastT=now;
   const r=sec.getBoundingClientRect(),vh=innerHeight;
