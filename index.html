@@ -390,7 +390,7 @@ body.free .journey{pointer-events:none}
 #fire{position:fixed;inset:0;z-index:200;pointer-events:none;width:100vw;height:100vh}
 #fireveil{position:fixed;inset:0;z-index:199;pointer-events:none;background:radial-gradient(ellipse at 50% 85%,#ffb347 0%,#c4401a 35%,#2a0d06 75%,#0c0604 100%);opacity:0;transition:opacity .9s}
 
-.mbtn{margin-top:8px;font:15px "Forum",serif;letter-spacing:.06em;padding:8px 12px;min-height:40px;border:1px solid var(--mal);background:var(--mal);color:#fff;cursor:pointer}
+.mwrap{margin-top:8px}.mwrap>summary{list-style:none}.mwrap>summary::-webkit-details-marker{display:none}.mwrap[open]>summary{background:none;color:var(--mal)}.mbtn{display:inline-block;font:15px "Forum",serif;letter-spacing:.06em;padding:8px 12px;min-height:40px;border:1px solid var(--mal);background:var(--mal);color:#fff;cursor:pointer}
 .mnote{color:var(--crim);margin:6px 0 0;font-style:italic}
 .mans{margin-top:8px;padding:10px 14px;border-left:4px solid var(--mal);background:rgba(30,90,70,.08);font-size:15.5px;color:var(--ink)}
 .mans ul{margin:6px 0 6px 18px;padding:0}.mans li{margin:3px 0}.mans p{margin:4px 0 0;font-style:italic}
@@ -1046,14 +1046,13 @@ const MANS={
  x0:["No. The February Revolution was largely unplanned: hungry crowds, strikes and a mutiny, not a plot.","Parvus's strike never came, the Rasputin murder changed nothing and Lenin arrived afterwards.","So the war's pressures (hunger, defeat) and chance (the weather, the Tsar's absence) mattered more. Special operations mattered more for October."],
  fq:["Preconditions explain why discontent was so deep and so widespread; they nearly caused revolution in 1905 and caused strikes in 1914.","The war explains the timing, and why the army finally turned against the Tsar; in 1905 the army stayed loyal and the revolution failed.","Neither ingredient nor heat alone was likely enough: other countries suffered in the war without revolution. A strong answer reaches a clear judgement and supports it with evidence from both pages."]
 };
-document.addEventListener("click",e=>{const b=e.target.closest(".mbtn");if(!b)return;e.preventDefault();const d=b.closest("details"),ta=d&&d.querySelector("textarea"),box=d&&d.querySelector(".mans"),note=d&&d.querySelector(".mnote");if(!box)return;if(!ta||ta.value.trim().length<20){if(note){note.hidden=false;note.textContent="Write your own answer first (at least a full sentence), then compare."}if(ta)ta.focus();return}if(note)note.hidden=true;box.hidden=!box.hidden;b.textContent=box.hidden?"Compare with a historian":"Hide the historian's points"});
-document.addEventListener("input",e=>{const t=e.target;if(!t.dataset||!t.dataset.tk)return;const d=t.closest("details"),n=d&&d.querySelector(".mnote");if(n&&t.value.trim().length>=20)n.hidden=true});
+/* the historian's points use a native <details>, so they open without any script */
 
 /* think-question answer boxes */
 const TKEY="ru1914-think";let thk={};try{thk=JSON.parse(localStorage.getItem(TKEY)||"{}")||{}}catch(e){thk={}}
 const TQ={};
 const WARQ="Who was hit hardest by this, and how might it change what they expected of the Tsar?";
-function ansHTML(k,q){TQ[k]=q;const v=thk[k]||"";return `<details class="ans"${v?" open":""}><summary>${v?"Your answer ✓":"Write your answer"}</summary><textarea data-tk="${k}" rows="3" placeholder="Type your answer. It saves in this browser.">${esc(v)}</textarea>${MANS[k]?`<button type="button" class="mbtn">Compare with a historian</button><p class="mnote small" hidden></p><div class="mans" hidden><b>Points a strong answer might include</b><ul>${MANS[k].map(x=>`<li>${esc(x)}</li>`).join("")}</ul><p>Did you include these? Add anything you missed, in your own words.</p></div>`:""}</details>`}
+function ansHTML(k,q){TQ[k]=q;const v=thk[k]||"";return `<details class="ans"${v?" open":""}><summary>${v?"Your answer ✓":"Write your answer"}</summary><textarea data-tk="${k}" rows="3" placeholder="Type your answer. It saves in this browser.">${esc(v)}</textarea>${MANS[k]?`<details class="mwrap"><summary class="mbtn">Compare with a historian</summary><div class="mans"><b>Points a strong answer might include</b><ul>${MANS[k].map(x=>`<li>${esc(x)}</li>`).join("")}</ul><p>Did you include these? Add anything you missed, in your own words.</p></div></details>`:""}</details>`}
 document.addEventListener("input",e=>{const t=e.target;if(!t.dataset||!t.dataset.tk)return;thk[t.dataset.tk]=t.value;try{localStorage.setItem(TKEY,JSON.stringify(thk))}catch(_){}const s=t.closest("details").querySelector("summary");s.textContent=t.value?"Your answer ✓":"Write your answer"});
 function thinkText(){const ks=Object.keys(thk).filter(k=>thk[k]&&thk[k].trim());if(!ks.length)return "";const L=["","MY ANSWERS TO THE THINK QUESTIONS",""];
  ks.forEach(k=>{L.push((RTITLE[k]||k)+(TQ[k]?"\nQ: "+TQ[k]:""));L.push("A: "+thk[k].trim());L.push("")});return L.join("\n")}
